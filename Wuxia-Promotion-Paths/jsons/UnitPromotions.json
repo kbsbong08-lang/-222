@@ -1,0 +1,7652 @@
+[
+  {
+    "name": "WH Shaolin Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "소림사 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M1T1",
+    "prerequisites": [
+      "WH Shaolin Initiate"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 나한권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M1T2",
+    "prerequisites": [
+      "WH Shaolin M1T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 나한권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M2T1",
+    "prerequisites": [
+      "WH Shaolin M1T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대력금강수 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M2T2",
+    "prerequisites": [
+      "WH Shaolin M2T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대력금강수 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M3T1",
+    "prerequisites": [
+      "WH Shaolin M2T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 백보신권 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin M3T2",
+    "prerequisites": [
+      "WH Shaolin M3T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <vs cities>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 백보신권 대성: 도시 상대 전투력 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I1T1",
+    "prerequisites": [
+      "WH Shaolin Initiate"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I1T2",
+    "prerequisites": [
+      "WH Shaolin I1T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 호신강기 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I2T1",
+    "prerequisites": [
+      "WH Shaolin I1T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 금강불괴신공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I2T2",
+    "prerequisites": [
+      "WH Shaolin I2T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when defending>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 금강불괴신공 대성: 방어 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I3T1",
+    "prerequisites": [
+      "WH Shaolin I2T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 세수경 초성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin I3T2",
+    "prerequisites": [
+      "WH Shaolin I3T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+8] HP when healing"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 세수경 대성: 휴식 회복 +8. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S1T1",
+    "prerequisites": [
+      "WH Shaolin Initiate"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 금강부동신법 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S1T2",
+    "prerequisites": [
+      "WH Shaolin S1T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 금강부동신법 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S2T1",
+    "prerequisites": [
+      "WH Shaolin S1T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 일위도강 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S2T2",
+    "prerequisites": [
+      "WH Shaolin S2T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "Eliminates combat penalty for attacking over a river"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 일위도강 대성: 강을 건너 공격할 때의 불이익 제거. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S3T1",
+    "prerequisites": [
+      "WH Shaolin S2T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Mounted] units>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 사자후 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin S3T2",
+    "prerequisites": [
+      "WH Shaolin S3T1"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+35]% Strength <vs [Mounted] units>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 사자후 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Shaolin Ultimate",
+    "prerequisites": [
+      "WH Shaolin M3T2",
+      "WH Shaolin I3T2",
+      "WH Shaolin S3T2"
+    ],
+    "unitTypes": [
+      "WH Shaolin Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength",
+      "[+10] HP when healing",
+      "Only available <for units with [WH Shaolin M3T2]>",
+      "Only available <for units with [WH Shaolin I3T2]>",
+      "Only available <for units with [WH Shaolin S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 역근경: 전투력 +40%, 휴식 회복 +10. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "무당파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M1T1",
+    "prerequisites": [
+      "WH Wudang Initiate"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 면장 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M1T2",
+    "prerequisites": [
+      "WH Wudang M1T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 면장 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M2T1",
+    "prerequisites": [
+      "WH Wudang M1T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 태극권 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M2T2",
+    "prerequisites": [
+      "WH Wudang M2T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 태극권 대성: 근접 방어 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M3T1",
+    "prerequisites": [
+      "WH Wudang M2T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 태극검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang M3T2",
+    "prerequisites": [
+      "WH Wudang M3T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 태극검법 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I1T1",
+    "prerequisites": [
+      "WH Wudang Initiate"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 태극기공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I1T2",
+    "prerequisites": [
+      "WH Wudang I1T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 태극기공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I2T1",
+    "prerequisites": [
+      "WH Wudang I1T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 양의심법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I2T2",
+    "prerequisites": [
+      "WH Wudang I2T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 양의심법 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I3T1",
+    "prerequisites": [
+      "WH Wudang I2T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 순양무극공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang I3T2",
+    "prerequisites": [
+      "WH Wudang I3T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 순양무극공 대성: 방어 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S1T1",
+    "prerequisites": [
+      "WH Wudang Initiate"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 구궁보 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S1T2",
+    "prerequisites": [
+      "WH Wudang S1T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 구궁보 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S2T1",
+    "prerequisites": [
+      "WH Wudang S1T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 제운종 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S2T2",
+    "prerequisites": [
+      "WH Wudang S2T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 제운종 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S3T1",
+    "prerequisites": [
+      "WH Wudang S2T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 진무칠절진 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang S3T2",
+    "prerequisites": [
+      "WH Wudang S3T1"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 진무칠절진 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang Ultimate",
+    "prerequisites": [
+      "WH Wudang M3T2",
+      "WH Wudang I3T2",
+      "WH Wudang S3T2"
+    ],
+    "unitTypes": [
+      "WH Wudang Disciple"
+    ],
+    "uniques": [
+      "[+50]% Strength <when defending>",
+      "[+20]% Strength <when attacking>",
+      "Can move after attacking",
+      "Only available <for units with [WH Wudang M3T2]>",
+      "Only available <for units with [WH Wudang I3T2]>",
+      "Only available <for units with [WH Wudang S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 태극혜검: 방어 +50%, 공격 +20%, 공격 후 남은 이동력으로 이동 가능. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "화산파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M1T1",
+    "prerequisites": [
+      "WH Huashan Initiate"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 육합검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M1T2",
+    "prerequisites": [
+      "WH Huashan M1T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 육합검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M2T1",
+    "prerequisites": [
+      "WH Huashan M1T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 낙영검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M2T2",
+    "prerequisites": [
+      "WH Huashan M2T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 낙영검법 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M3T1",
+    "prerequisites": [
+      "WH Huashan M2T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 매화영롱검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan M3T2",
+    "prerequisites": [
+      "WH Huashan M3T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 매화영롱검 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I1T1",
+    "prerequisites": [
+      "WH Huashan Initiate"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+5]% XP gained from combat"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 육합공 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I1T2",
+    "prerequisites": [
+      "WH Huashan I1T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+10]% XP gained from combat"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 육합공 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I2T1",
+    "prerequisites": [
+      "WH Huashan I1T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 매화기공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I2T2",
+    "prerequisites": [
+      "WH Huashan I2T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 매화기공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I3T1",
+    "prerequisites": [
+      "WH Huashan I2T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 자하신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan I3T2",
+    "prerequisites": [
+      "WH Huashan I3T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 자하신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S1T1",
+    "prerequisites": [
+      "WH Huashan Initiate"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 오행매화보 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S1T2",
+    "prerequisites": [
+      "WH Huashan S1T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 오행매화보 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S2T1",
+    "prerequisites": [
+      "WH Huashan S1T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 암향표 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S2T2",
+    "prerequisites": [
+      "WH Huashan S2T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 암향표 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S3T1",
+    "prerequisites": [
+      "WH Huashan S2T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 태을미리보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan S3T2",
+    "prerequisites": [
+      "WH Huashan S3T1"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 태을미리보 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan Ultimate",
+    "prerequisites": [
+      "WH Huashan M3T2",
+      "WH Huashan I3T2",
+      "WH Huashan S3T2"
+    ],
+    "unitTypes": [
+      "WH Huashan Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength <when attacking>",
+      "[1] additional attacks per turn",
+      "Only available <for units with [WH Huashan M3T2]>",
+      "Only available <for units with [WH Huashan I3T2]>",
+      "Only available <for units with [WH Huashan S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 이십사수매화검법: 공격 +40%, 턴당 공격 기회 +1 (남은 이동력 필요). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 추가 공격은 +1회이며 공격마다 남은 이동력이 필요합니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "종남파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M1T1",
+    "prerequisites": [
+      "WH Zhongnan Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 장괘장권구식 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M1T2",
+    "prerequisites": [
+      "WH Zhongnan M1T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 장괘장권구식 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M2T1",
+    "prerequisites": [
+      "WH Zhongnan M1T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 유운검법 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M2T2",
+    "prerequisites": [
+      "WH Zhongnan M2T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 유운검법 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M3T1",
+    "prerequisites": [
+      "WH Zhongnan M2T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 낙뢰구검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan M3T2",
+    "prerequisites": [
+      "WH Zhongnan M3T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 낙뢰구검 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I1T1",
+    "prerequisites": [
+      "WH Zhongnan Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 정심토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I1T2",
+    "prerequisites": [
+      "WH Zhongnan I1T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 정심토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I2T1",
+    "prerequisites": [
+      "WH Zhongnan I1T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% XP gained from combat"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현문축기 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I2T2",
+    "prerequisites": [
+      "WH Zhongnan I2T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+10]% XP gained from combat"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현문축기 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I3T1",
+    "prerequisites": [
+      "WH Zhongnan I2T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 은하천강신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan I3T2",
+    "prerequisites": [
+      "WH Zhongnan I3T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 은하천강신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S1T1",
+    "prerequisites": [
+      "WH Zhongnan Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 월녀보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S1T2",
+    "prerequisites": [
+      "WH Zhongnan S1T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 월녀보 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S2T1",
+    "prerequisites": [
+      "WH Zhongnan S1T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 유운비수 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S2T2",
+    "prerequisites": [
+      "WH Zhongnan S2T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 유운비수 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S3T1",
+    "prerequisites": [
+      "WH Zhongnan S2T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Mounted] units>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천둔장법 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan S3T2",
+    "prerequisites": [
+      "WH Zhongnan S3T1"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+35]% Strength <vs [Mounted] units>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천둔장법 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan Ultimate",
+    "prerequisites": [
+      "WH Zhongnan M3T2",
+      "WH Zhongnan I3T2",
+      "WH Zhongnan S3T2"
+    ],
+    "unitTypes": [
+      "WH Zhongnan Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength",
+      "[+20]% Strength <when defending>",
+      "[+60]% to Flank Attack bonuses",
+      "Only available <for units with [WH Zhongnan M3T2]>",
+      "Only available <for units with [WH Zhongnan I3T2]>",
+      "Only available <for units with [WH Zhongnan S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 천하삼십육검법: 전투력 +30%, 방어 +20%, 기본 협공 보너스 +60% 강화 (고정 전투력이 아닌 협공 배율 보너스). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "공동파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M1T1",
+    "prerequisites": [
+      "WH Kongtong Initiate"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복마검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M1T2",
+    "prerequisites": [
+      "WH Kongtong M1T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복마검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M2T1",
+    "prerequisites": [
+      "WH Kongtong M1T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복마대력수 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M2T2",
+    "prerequisites": [
+      "WH Kongtong M2T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복마대력수 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M3T1",
+    "prerequisites": [
+      "WH Kongtong M2T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 광성이십사단공 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong M3T2",
+    "prerequisites": [
+      "WH Kongtong M3T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 광성이십사단공 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I1T1",
+    "prerequisites": [
+      "WH Kongtong Initiate"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 양의축기 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I1T2",
+    "prerequisites": [
+      "WH Kongtong I1T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 양의축기 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I2T1",
+    "prerequisites": [
+      "WH Kongtong I1T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 복마신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I2T2",
+    "prerequisites": [
+      "WH Kongtong I2T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 복마신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I3T1",
+    "prerequisites": [
+      "WH Kongtong I2T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 칠상조화결 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong I3T2",
+    "prerequisites": [
+      "WH Kongtong I3T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 칠상조화결 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S1T1",
+    "prerequisites": [
+      "WH Kongtong Initiate"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 복마보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S1T2",
+    "prerequisites": [
+      "WH Kongtong S1T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 복마보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S2T1",
+    "prerequisites": [
+      "WH Kongtong S1T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 관혼팔담진 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S2T2",
+    "prerequisites": [
+      "WH Kongtong S2T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 관혼팔담진 대성: 방어 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S3T1",
+    "prerequisites": [
+      "WH Kongtong S2T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs cities>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 내경관통 초성: 도시 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong S3T2",
+    "prerequisites": [
+      "WH Kongtong S3T1"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+35]% Strength <vs cities>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 내경관통 대성: 도시 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong Ultimate",
+    "prerequisites": [
+      "WH Kongtong M3T2",
+      "WH Kongtong I3T2",
+      "WH Kongtong S3T2"
+    ],
+    "unitTypes": [
+      "WH Kongtong Disciple"
+    ],
+    "uniques": [
+      "[+60]% Strength <when attacking>",
+      "[+30]% Strength <vs [Wounded] units>",
+      "Only available <for units with [WH Kongtong M3T2]>",
+      "Only available <for units with [WH Kongtong I3T2]>",
+      "Only available <for units with [WH Kongtong S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 칠상권: 공격 +60%, 부상 적 부대 상대 전투력 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "곤륜파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M1T1",
+    "prerequisites": [
+      "WH Kunlun Initiate"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 운학장 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M1T2",
+    "prerequisites": [
+      "WH Kunlun M1T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 운학장 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M2T1",
+    "prerequisites": [
+      "WH Kunlun M1T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용호풍운조 초성: 험지 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M2T2",
+    "prerequisites": [
+      "WH Kunlun M2T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용호풍운조 대성: 험지 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M3T1",
+    "prerequisites": [
+      "WH Kunlun M2T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용무선회각 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun M3T2",
+    "prerequisites": [
+      "WH Kunlun M3T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용무선회각 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I1T1",
+    "prerequisites": [
+      "WH Kunlun Initiate"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 옥심귀일공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I1T2",
+    "prerequisites": [
+      "WH Kunlun I1T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 옥심귀일공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I2T1",
+    "prerequisites": [
+      "WH Kunlun I1T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 상청무상신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I2T2",
+    "prerequisites": [
+      "WH Kunlun I2T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 상청무상신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I3T1",
+    "prerequisites": [
+      "WH Kunlun I2T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 운룡호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun I3T2",
+    "prerequisites": [
+      "WH Kunlun I3T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 운룡호신강기 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S1T1",
+    "prerequisites": [
+      "WH Kunlun Initiate"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 운해비영 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S1T2",
+    "prerequisites": [
+      "WH Kunlun S1T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 운해비영 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S2T1",
+    "prerequisites": [
+      "WH Kunlun S1T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Hill]"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 운룡대팔식 초성: 언덕 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S2T2",
+    "prerequisites": [
+      "WH Kunlun S2T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Rough terrain] tiles> <when attacking>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 운룡대팔식 대성: 험지 공격 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S3T1",
+    "prerequisites": [
+      "WH Kunlun S2T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 용봉대구식 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun S3T2",
+    "prerequisites": [
+      "WH Kunlun S3T1"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+40]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 용봉대구식 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun Ultimate",
+    "prerequisites": [
+      "WH Kunlun M3T2",
+      "WH Kunlun I3T2",
+      "WH Kunlun S3T2"
+    ],
+    "unitTypes": [
+      "WH Kunlun Disciple"
+    ],
+    "uniques": [
+      "[+50]% Strength <when fighting in [Rough terrain] tiles>",
+      "[+25]% Strength <when attacking>",
+      "Eliminates combat penalty for attacking over a river",
+      "Only available <for units with [WH Kunlun M3T2]>",
+      "Only available <for units with [WH Kunlun I3T2]>",
+      "Only available <for units with [WH Kunlun S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 태허도룡검법: 험지 전투력 +50%, 공격 +25%, 강을 건너 공격할 때의 불이익 제거. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "아미파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M1T1",
+    "prerequisites": [
+      "WH Emei Initiate"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복호권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M1T2",
+    "prerequisites": [
+      "WH Emei M1T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 복호권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M2T1",
+    "prerequisites": [
+      "WH Emei M1T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 표설천운장 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M2T2",
+    "prerequisites": [
+      "WH Emei M2T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 표설천운장 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M3T1",
+    "prerequisites": [
+      "WH Emei M2T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대라수미혜검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei M3T2",
+    "prerequisites": [
+      "WH Emei M3T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대라수미혜검 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I1T1",
+    "prerequisites": [
+      "WH Emei Initiate"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 대정신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I1T2",
+    "prerequisites": [
+      "WH Emei I1T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 대정신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I2T1",
+    "prerequisites": [
+      "WH Emei I1T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 무상금광신공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I2T2",
+    "prerequisites": [
+      "WH Emei I2T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 무상금광신공 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I3T1",
+    "prerequisites": [
+      "WH Emei I2T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 관음금정신공 초성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei I3T2",
+    "prerequisites": [
+      "WH Emei I3T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 관음금정신공 대성: 방어 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S1T1",
+    "prerequisites": [
+      "WH Emei Initiate"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 탄금지 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S1T2",
+    "prerequisites": [
+      "WH Emei S1T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Wounded] units>"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 탄금지 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S2T1",
+    "prerequisites": [
+      "WH Emei S1T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 구전환영보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S2T2",
+    "prerequisites": [
+      "WH Emei S2T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 구전환영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S3T1",
+    "prerequisites": [
+      "WH Emei S2T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 비상련화 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei S3T2",
+    "prerequisites": [
+      "WH Emei S3T1"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 비상련화 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei Ultimate",
+    "prerequisites": [
+      "WH Emei M3T2",
+      "WH Emei I3T2",
+      "WH Emei S3T2"
+    ],
+    "unitTypes": [
+      "WH Emei Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength",
+      "[+5] HP when healing",
+      "All adjacent units heal [+15] HP when healing",
+      "Only available <for units with [WH Emei M3T2]>",
+      "Only available <for units with [WH Emei I3T2]>",
+      "Only available <for units with [WH Emei S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 불광보조: 전투력 +30%, 휴식 회복 +5, 인접한 다른 아군의 휴식 회복 +15 (자기 제외, 동일 오라 비중첩). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 인접 아군 회복 오라는 MapUnit.kt에서 최댓값만 적용되므로 여러 부대를 붙여도 중첩되지 않으며 자기 자신에게는 중복 적용되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "청성파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M1T1",
+    "prerequisites": [
+      "WH Qingcheng Initiate"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 송풍검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M1T2",
+    "prerequisites": [
+      "WH Qingcheng M1T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 송풍검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M2T1",
+    "prerequisites": [
+      "WH Qingcheng M1T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 청풍검법 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M2T2",
+    "prerequisites": [
+      "WH Qingcheng M2T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 청풍검법 대성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M3T1",
+    "prerequisites": [
+      "WH Qingcheng M2T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 최심장 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng M3T2",
+    "prerequisites": [
+      "WH Qingcheng M3T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 최심장 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I1T1",
+    "prerequisites": [
+      "WH Qingcheng Initiate"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 청명심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I1T2",
+    "prerequisites": [
+      "WH Qingcheng I1T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 청명심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I2T1",
+    "prerequisites": [
+      "WH Qingcheng I1T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 대라무위신공 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I2T2",
+    "prerequisites": [
+      "WH Qingcheng I2T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 대라무위신공 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I3T1",
+    "prerequisites": [
+      "WH Qingcheng I2T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만상귀일신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng I3T2",
+    "prerequisites": [
+      "WH Qingcheng I3T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만상귀일신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S1T1",
+    "prerequisites": [
+      "WH Qingcheng Initiate"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 비류보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S1T2",
+    "prerequisites": [
+      "WH Qingcheng S1T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 비류보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S2T1",
+    "prerequisites": [
+      "WH Qingcheng S1T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Forest]"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 세류표 초성: 숲 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S2T2",
+    "prerequisites": [
+      "WH Qingcheng S2T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Jungle]"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 세류표 대성: 정글 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S3T1",
+    "prerequisites": [
+      "WH Qingcheng S2T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 환환미종보 초성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng S3T2",
+    "prerequisites": [
+      "WH Qingcheng S3T1"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+10]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 환환미종보 대성: 적 통제구역 무시, 근접 방어 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng Ultimate",
+    "prerequisites": [
+      "WH Qingcheng M3T2",
+      "WH Qingcheng I3T2",
+      "WH Qingcheng S3T2"
+    ],
+    "unitTypes": [
+      "WH Qingcheng Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength <when attacking>",
+      "[+1] Movement",
+      "Can move after attacking",
+      "Only available <for units with [WH Qingcheng M3T2]>",
+      "Only available <for units with [WH Qingcheng I3T2]>",
+      "Only available <for units with [WH Qingcheng S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 청운적하검법: 공격 +40%, 이동력 +1, 공격 후 남은 이동력으로 이동 가능. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "점창파 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M1T1",
+    "prerequisites": [
+      "WH Diancang Initiate"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 기봉검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M1T2",
+    "prerequisites": [
+      "WH Diancang M1T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 기봉검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M2T1",
+    "prerequisites": [
+      "WH Diancang M1T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 분광삼십육검 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M2T2",
+    "prerequisites": [
+      "WH Diancang M2T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when attacking>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 분광삼십육검 대성: 공격 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M3T1",
+    "prerequisites": [
+      "WH Diancang M2T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 회풍무류검법 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang M3T2",
+    "prerequisites": [
+      "WH Diancang M3T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 회풍무류검법 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I1T1",
+    "prerequisites": [
+      "WH Diancang Initiate"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 점창심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I1T2",
+    "prerequisites": [
+      "WH Diancang I1T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 점창심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I2T1",
+    "prerequisites": [
+      "WH Diancang I1T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+5]% XP gained from combat"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 관일심결 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I2T2",
+    "prerequisites": [
+      "WH Diancang I2T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+10]% XP gained from combat"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 관일심결 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I3T1",
+    "prerequisites": [
+      "WH Diancang I2T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 사일진기 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang I3T2",
+    "prerequisites": [
+      "WH Diancang I3T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 사일진기 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S1T1",
+    "prerequisites": [
+      "WH Diancang Initiate"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 추풍보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S1T2",
+    "prerequisites": [
+      "WH Diancang S1T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 추풍보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S2T1",
+    "prerequisites": [
+      "WH Diancang S1T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 응안결 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S2T2",
+    "prerequisites": [
+      "WH Diancang S2T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 응안결 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S3T1",
+    "prerequisites": [
+      "WH Diancang S2T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 응비신법 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang S3T2",
+    "prerequisites": [
+      "WH Diancang S3T1"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+40]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 응비신법 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang Ultimate",
+    "prerequisites": [
+      "WH Diancang M3T2",
+      "WH Diancang I3T2",
+      "WH Diancang S3T2"
+    ],
+    "unitTypes": [
+      "WH Diancang Disciple"
+    ],
+    "uniques": [
+      "[+70]% Strength <vs [Wounded] units>",
+      "[+30]% Strength <when attacking>",
+      "Only available <for units with [WH Diancang M3T2]>",
+      "Only available <for units with [WH Diancang I3T2]>",
+      "Only available <for units with [WH Diancang S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 사일검법: 부상 적 부대 상대 전투력 +70%, 공격 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "개방 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M1T1",
+    "prerequisites": [
+      "WH Beggars Initiate"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 쇄비권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M1T2",
+    "prerequisites": [
+      "WH Beggars M1T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 쇄비권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M2T1",
+    "prerequisites": [
+      "WH Beggars M1T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 취팔선권 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M2T2",
+    "prerequisites": [
+      "WH Beggars M2T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 취팔선권 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M3T1",
+    "prerequisites": [
+      "WH Beggars M2T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용음십이수 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars M3T2",
+    "prerequisites": [
+      "WH Beggars M3T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 용음십이수 대성: 공격 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I1T1",
+    "prerequisites": [
+      "WH Beggars Initiate"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 개방토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I1T2",
+    "prerequisites": [
+      "WH Beggars I1T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 개방토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I2T1",
+    "prerequisites": [
+      "WH Beggars I1T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 항룡심결 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I2T2",
+    "prerequisites": [
+      "WH Beggars I2T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 항룡심결 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I3T1",
+    "prerequisites": [
+      "WH Beggars I2T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 유룡호체공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars I3T2",
+    "prerequisites": [
+      "WH Beggars I3T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 유룡호체공 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S1T1",
+    "prerequisites": [
+      "WH Beggars Initiate"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 유랑보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S1T2",
+    "prerequisites": [
+      "WH Beggars S1T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 유랑보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S2T1",
+    "prerequisites": [
+      "WH Beggars S1T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 타구진 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S2T2",
+    "prerequisites": [
+      "WH Beggars S2T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+20]% to Flank Attack bonuses"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 타구진 대성: 기본 협공 보너스 +20% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S3T1",
+    "prerequisites": [
+      "WH Beggars S2T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+10]% Strength <vs [Mounted] units>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 타구봉법 초성: 기병 상대 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars S3T2",
+    "prerequisites": [
+      "WH Beggars S3T1"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength <vs [Mounted] units>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 타구봉법 대성: 기병 상대 전투력 +40%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars Ultimate",
+    "prerequisites": [
+      "WH Beggars M3T2",
+      "WH Beggars I3T2",
+      "WH Beggars S3T2"
+    ],
+    "unitTypes": [
+      "WH Beggars Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength",
+      "[-30]% maintenance costs",
+      "Only available <for units with [WH Beggars M3T2]>",
+      "Only available <for units with [WH Beggars I3T2]>",
+      "Only available <for units with [WH Beggars S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 항룡십팔장: 전투력 +40%, 해당 부대 유지비 -30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "남궁세가 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M1T1",
+    "prerequisites": [
+      "WH Nangong Initiate"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 철검십식 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M1T2",
+    "prerequisites": [
+      "WH Nangong M1T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 철검십식 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M2T1",
+    "prerequisites": [
+      "WH Nangong M1T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대연검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M2T2",
+    "prerequisites": [
+      "WH Nangong M2T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when attacking>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 대연검법 대성: 공격 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M3T1",
+    "prerequisites": [
+      "WH Nangong M2T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 창궁무애검법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong M3T2",
+    "prerequisites": [
+      "WH Nangong M3T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 창궁무애검법 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I1T1",
+    "prerequisites": [
+      "WH Nangong Initiate"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 창궁대연신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I1T2",
+    "prerequisites": [
+      "WH Nangong I1T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 창궁대연신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I2T1",
+    "prerequisites": [
+      "WH Nangong I1T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천뢰기 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I2T2",
+    "prerequisites": [
+      "WH Nangong I2T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천뢰기 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I3T1",
+    "prerequisites": [
+      "WH Nangong I2T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천뢰제왕신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong I3T2",
+    "prerequisites": [
+      "WH Nangong I3T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천뢰제왕신공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S1T1",
+    "prerequisites": [
+      "WH Nangong Initiate"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천풍신법 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S1T2",
+    "prerequisites": [
+      "WH Nangong S1T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천풍신법 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S2T1",
+    "prerequisites": [
+      "WH Nangong S1T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[-5]% maintenance costs"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천리호정 초성: 해당 부대 유지비 -5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S2T2",
+    "prerequisites": [
+      "WH Nangong S2T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천리호정 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S3T1",
+    "prerequisites": [
+      "WH Nangong S2T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 무한보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong S3T2",
+    "prerequisites": [
+      "WH Nangong S3T1"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 무한보 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong Ultimate",
+    "prerequisites": [
+      "WH Nangong M3T2",
+      "WH Nangong I3T2",
+      "WH Nangong S3T2"
+    ],
+    "unitTypes": [
+      "WH Nangong Disciple"
+    ],
+    "uniques": [
+      "[+60]% Strength",
+      "Only available <for units with [WH Nangong M3T2]>",
+      "Only available <for units with [WH Nangong I3T2]>",
+      "Only available <for units with [WH Nangong S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 제왕검형: 전투력 +60%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "사천당가 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M1T1",
+    "prerequisites": [
+      "WH Tang Initiate"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 우모침 초성: 원거리 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M1T2",
+    "prerequisites": [
+      "WH Tang M1T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 우모침 대성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M2T1",
+    "prerequisites": [
+      "WH Tang M1T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 수전 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M2T2",
+    "prerequisites": [
+      "WH Tang M2T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 수전 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M3T1",
+    "prerequisites": [
+      "WH Tang M2T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 폭우이화침 초성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang M3T2",
+    "prerequisites": [
+      "WH Tang M3T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 폭우이화침 대성: 원거리 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I1T1",
+    "prerequisites": [
+      "WH Tang Initiate"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 독기토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I1T2",
+    "prerequisites": [
+      "WH Tang I1T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 독기토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I2T1",
+    "prerequisites": [
+      "WH Tang I1T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 독맥순환 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I2T2",
+    "prerequisites": [
+      "WH Tang I2T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 독맥순환 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I3T1",
+    "prerequisites": [
+      "WH Tang I2T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만독호체 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang I3T2",
+    "prerequisites": [
+      "WH Tang I3T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만독호체 대성: 근접 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S1T1",
+    "prerequisites": [
+      "WH Tang Initiate"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 용독술 초성: 원거리 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S1T2",
+    "prerequisites": [
+      "WH Tang S1T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 용독술 대성: 원거리 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S2T1",
+    "prerequisites": [
+      "WH Tang S1T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 금침술 초성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S2T2",
+    "prerequisites": [
+      "WH Tang S2T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "All adjacent units heal [+2] HP when healing"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 금침술 대성: 인접한 다른 아군의 휴식 회복 +2 (자기 제외, 동일 오라 비중첩). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S3T1",
+    "prerequisites": [
+      "WH Tang S2T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 허공섭물 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang S3T2",
+    "prerequisites": [
+      "WH Tang S3T1"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement",
+      "[+10]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 허공섭물 대성: 이동력 +1, 원거리 공격 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang Ultimate",
+    "prerequisites": [
+      "WH Tang M3T2",
+      "WH Tang I3T2",
+      "WH Tang S3T2"
+    ],
+    "unitTypes": [
+      "WH Tang Disciple"
+    ],
+    "uniques": [
+      "[+1] Range",
+      "[+40]% Strength <when attacking>",
+      "Only available <for units with [WH Tang M3T2]>",
+      "Only available <for units with [WH Tang I3T2]>",
+      "Only available <for units with [WH Tang S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 만천화우: 사거리 +1, 원거리 공격 +40%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 사천당가 문파원은 기본 사거리 2의 원거리 부대이며 만천화우 습득 시 사거리 3이 됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "하북팽가 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M1T1",
+    "prerequisites": [
+      "WH Peng Initiate"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 파갑추 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M1T2",
+    "prerequisites": [
+      "WH Peng M1T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 파갑추 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M2T1",
+    "prerequisites": [
+      "WH Peng M1T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤연환탈백도 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M2T2",
+    "prerequisites": [
+      "WH Peng M2T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Wounded] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤연환탈백도 대성: 부상 적 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M3T1",
+    "prerequisites": [
+      "WH Peng M2T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 오호단문도 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng M3T2",
+    "prerequisites": [
+      "WH Peng M3T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 오호단문도 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I1T1",
+    "prerequisites": [
+      "WH Peng Initiate"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 건곤미허신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I1T2",
+    "prerequisites": [
+      "WH Peng I1T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 건곤미허신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I2T1",
+    "prerequisites": [
+      "WH Peng I1T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혼원벽력신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I2T2",
+    "prerequisites": [
+      "WH Peng I2T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혼원벽력신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I3T1",
+    "prerequisites": [
+      "WH Peng I2T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 철혈호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng I3T2",
+    "prerequisites": [
+      "WH Peng I3T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 철혈호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S1T1",
+    "prerequisites": [
+      "WH Peng Initiate"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혼원보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S1T2",
+    "prerequisites": [
+      "WH Peng S1T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혼원보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S2T1",
+    "prerequisites": [
+      "WH Peng S1T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 미허신보 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S2T2",
+    "prerequisites": [
+      "WH Peng S2T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 미허신보 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S3T1",
+    "prerequisites": [
+      "WH Peng S2T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 어기신풍 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng S3T2",
+    "prerequisites": [
+      "WH Peng S3T1"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+40]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 어기신풍 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng Ultimate",
+    "prerequisites": [
+      "WH Peng M3T2",
+      "WH Peng I3T2",
+      "WH Peng S3T2"
+    ],
+    "unitTypes": [
+      "WH Peng Disciple"
+    ],
+    "uniques": [
+      "[+80]% Strength <vs cities>",
+      "[+30]% Strength <when attacking>",
+      "Only available <for units with [WH Peng M3T2]>",
+      "Only available <for units with [WH Peng I3T2]>",
+      "Only available <for units with [WH Peng S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 혼원벽력도: 도시 상대 전투력 +80%, 공격 +30%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "제갈세가 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M1T1",
+    "prerequisites": [
+      "WH Zhuge Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Wounded] units>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 판관필법 초성: 부상 적 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M1T2",
+    "prerequisites": [
+      "WH Zhuge M1T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 판관필법 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M2T1",
+    "prerequisites": [
+      "WH Zhuge M1T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 회풍무궁선법 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M2T2",
+    "prerequisites": [
+      "WH Zhuge M2T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 회풍무궁선법 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M3T1",
+    "prerequisites": [
+      "WH Zhuge M2T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+10]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 삼법오행검진 초성: 기본 협공 보너스 +10% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge M3T2",
+    "prerequisites": [
+      "WH Zhuge M3T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+40]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 삼법오행검진 대성: 기본 협공 보너스 +40% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I1T1",
+    "prerequisites": [
+      "WH Zhuge Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현원전단신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I1T2",
+    "prerequisites": [
+      "WH Zhuge I1T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현원전단신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I2T1",
+    "prerequisites": [
+      "WH Zhuge I1T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 보화신공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I2T2",
+    "prerequisites": [
+      "WH Zhuge I2T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 보화신공 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I3T1",
+    "prerequisites": [
+      "WH Zhuge I2T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 구운열염관 초성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge I3T2",
+    "prerequisites": [
+      "WH Zhuge I3T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 구운열염관 대성: 원거리 방어 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S1T1",
+    "prerequisites": [
+      "WH Zhuge Initiate"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천기미리보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S1T2",
+    "prerequisites": [
+      "WH Zhuge S1T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천기미리보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S2T1",
+    "prerequisites": [
+      "WH Zhuge S1T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천기신행 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S2T2",
+    "prerequisites": [
+      "WH Zhuge S2T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "Eliminates combat penalty for attacking over a river"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천기신행 대성: 강을 건너 공격할 때의 불이익 제거. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S3T1",
+    "prerequisites": [
+      "WH Zhuge S2T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+10]% Strength <when defending> <within [1] tiles of a [City center]>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 기문둔갑 초성: 도시 1타일 이내 방어 +10% (원안 도시 주둔 방어의 엔진 호환 대안). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge S3T2",
+    "prerequisites": [
+      "WH Zhuge S3T1"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+40]% Strength <when defending> <within [1] tiles of a [City center]>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 기문둔갑 대성: 도시 1타일 이내 방어 +40% (원안 도시 주둔 방어의 엔진 호환 대안). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge Ultimate",
+    "prerequisites": [
+      "WH Zhuge M3T2",
+      "WH Zhuge I3T2",
+      "WH Zhuge S3T2"
+    ],
+    "unitTypes": [
+      "WH Zhuge Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength",
+      "[+25]% Strength bonus for [{Military} {other}] units within [1] tiles",
+      "Only available <for units with [WH Zhuge M3T2]>",
+      "Only available <for units with [WH Zhuge I3T2]>",
+      "Only available <for units with [WH Zhuge S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 팔진도 극의: 전투력 +20%, 1타일 이내 다른 아군 전투 부대의 전투력 +25% (자기 제외, 동일 오라 비중첩). 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. MapUnit.kt의 other 필터와 GreatGeneralImplementation.kt의 maxByOrNull로 자기 제외 및 동일 오라 비중첩을 적용합니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "모용세가 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M1T1",
+    "prerequisites": [
+      "WH Murong Initiate"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤파섬검 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M1T2",
+    "prerequisites": [
+      "WH Murong M1T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤파섬검 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M2T1",
+    "prerequisites": [
+      "WH Murong M1T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤백절검해 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M2T2",
+    "prerequisites": [
+      "WH Murong M2T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 건곤백절검해 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M3T1",
+    "prerequisites": [
+      "WH Murong M2T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Mounted] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 백가무학 초성: 기병 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong M3T2",
+    "prerequisites": [
+      "WH Murong M3T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+35]% Strength <vs [Mounted] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 백가무학 대성: 기병 상대 전투력 +35%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I1T1",
+    "prerequisites": [
+      "WH Murong Initiate"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 건곤무양신공 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I1T2",
+    "prerequisites": [
+      "WH Murong I1T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 건곤무양신공 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I2T1",
+    "prerequisites": [
+      "WH Murong I1T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 이화접목 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I2T2",
+    "prerequisites": [
+      "WH Murong I2T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 이화접목 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I3T1",
+    "prerequisites": [
+      "WH Murong I2T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 호신강기 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong I3T2",
+    "prerequisites": [
+      "WH Murong I3T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 호신강기 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S1T1",
+    "prerequisites": [
+      "WH Murong Initiate"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 일엽락 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S1T2",
+    "prerequisites": [
+      "WH Murong S1T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 일엽락 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S2T1",
+    "prerequisites": [
+      "WH Murong S1T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 이형환위 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S2T2",
+    "prerequisites": [
+      "WH Murong S2T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 이형환위 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S3T1",
+    "prerequisites": [
+      "WH Murong S2T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 연자신법 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong S3T2",
+    "prerequisites": [
+      "WH Murong S3T1"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 연자신법 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong Ultimate",
+    "prerequisites": [
+      "WH Murong M3T2",
+      "WH Murong I3T2",
+      "WH Murong S3T2"
+    ],
+    "unitTypes": [
+      "WH Murong Disciple"
+    ],
+    "uniques": [
+      "[+60]% Strength <when defending>",
+      "[+30]% Strength <vs [Melee] units> <when defending>",
+      "[+15]% Strength <when attacking>",
+      "Only available <for units with [WH Murong M3T2]>",
+      "Only available <for units with [WH Murong I3T2]>",
+      "Only available <for units with [WH Murong S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 두전성이: 방어 +60%, 근접 방어 +30%, 공격 +15%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 실제 피해 반사가 아니라 방어 특화 전투력 보너스입니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "마교 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M1T1",
+    "prerequisites": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마권법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M1T2",
+    "prerequisites": [
+      "WH HeavenlyDemon M1T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마권법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M2T1",
+    "prerequisites": [
+      "WH HeavenlyDemon M1T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마장법 초성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M2T2",
+    "prerequisites": [
+      "WH HeavenlyDemon M2T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마장법 대성: 근접 부대 상대 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M3T1",
+    "prerequisites": [
+      "WH HeavenlyDemon M2T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마검법 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon M3T2",
+    "prerequisites": [
+      "WH HeavenlyDemon M3T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 천마검법 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I1T1",
+    "prerequisites": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I1T2",
+    "prerequisites": [
+      "WH HeavenlyDemon I1T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I2T1",
+    "prerequisites": [
+      "WH HeavenlyDemon I1T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마기결 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I2T2",
+    "prerequisites": [
+      "WH HeavenlyDemon I2T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마기결 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I3T1",
+    "prerequisites": [
+      "WH HeavenlyDemon I2T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마강기 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon I3T2",
+    "prerequisites": [
+      "WH HeavenlyDemon I3T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 천마강기 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S1T1",
+    "prerequisites": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마유령보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S1T2",
+    "prerequisites": [
+      "WH HeavenlyDemon S1T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마유령보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S2T1",
+    "prerequisites": [
+      "WH HeavenlyDemon S1T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마잠영술 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S2T2",
+    "prerequisites": [
+      "WH HeavenlyDemon S2T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마잠영술 대성: 원거리 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S3T1",
+    "prerequisites": [
+      "WH HeavenlyDemon S2T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마군림보 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon S3T2",
+    "prerequisites": [
+      "WH HeavenlyDemon S3T1"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+45]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 천마군림보 대성: 기본 협공 보너스 +45% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon Ultimate",
+    "prerequisites": [
+      "WH HeavenlyDemon M3T2",
+      "WH HeavenlyDemon I3T2",
+      "WH HeavenlyDemon S3T2"
+    ],
+    "unitTypes": [
+      "WH HeavenlyDemon Disciple"
+    ],
+    "uniques": [
+      "[+50]% Strength",
+      "No damage penalty for wounded units",
+      "Only available <for units with [WH HeavenlyDemon M3T2]>",
+      "Only available <for units with [WH HeavenlyDemon I3T2]>",
+      "Only available <for units with [WH HeavenlyDemon S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 천마신공: 전투력 +50%, 부상에 따른 전투력 감소 제거. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "혈교 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M1T1",
+    "prerequisites": [
+      "WH BloodCult Initiate"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Wounded] units>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈영수 초성: 부상 적 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M1T2",
+    "prerequisites": [
+      "WH BloodCult M1T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈영수 대성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M2T1",
+    "prerequisites": [
+      "WH BloodCult M1T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈음장 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M2T2",
+    "prerequisites": [
+      "WH BloodCult M2T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈음장 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M3T1",
+    "prerequisites": [
+      "WH BloodCult M2T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈살조 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult M3T2",
+    "prerequisites": [
+      "WH BloodCult M3T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 혈살조 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I1T1",
+    "prerequisites": [
+      "WH BloodCult Initiate"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "Heals [2] damage if it kills a unit"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈기공 초성: 적 부대 처치 시 체력 2 회복. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I1T2",
+    "prerequisites": [
+      "WH BloodCult I1T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "Heals [3] damage if it kills a unit"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈기공 대성: 적 부대 처치 시 체력 3 회복. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I2T1",
+    "prerequisites": [
+      "WH BloodCult I1T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈해심법 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I2T2",
+    "prerequisites": [
+      "WH BloodCult I2T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈해심법 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I3T1",
+    "prerequisites": [
+      "WH BloodCult I2T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈마호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult I3T2",
+    "prerequisites": [
+      "WH BloodCult I3T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 혈마호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S1T1",
+    "prerequisites": [
+      "WH BloodCult Initiate"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈영보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S1T2",
+    "prerequisites": [
+      "WH BloodCult S1T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S2T1",
+    "prerequisites": [
+      "WH BloodCult S1T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈둔술 초성: 근접 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S2T2",
+    "prerequisites": [
+      "WH BloodCult S2T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units> <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈둔술 대성: 근접 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S3T1",
+    "prerequisites": [
+      "WH BloodCult S2T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈혼추적술 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult S3T2",
+    "prerequisites": [
+      "WH BloodCult S3T1"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 혈혼추적술 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult Ultimate",
+    "prerequisites": [
+      "WH BloodCult M3T2",
+      "WH BloodCult I3T2",
+      "WH BloodCult S3T2"
+    ],
+    "unitTypes": [
+      "WH BloodCult Disciple"
+    ],
+    "uniques": [
+      "Heals [30] damage if it kills a unit",
+      "[+40]% Strength <when attacking>",
+      "Only available <for units with [WH BloodCult M3T2]>",
+      "Only available <for units with [WH BloodCult I3T2]>",
+      "Only available <for units with [WH BloodCult S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 혈신대법: 적 부대 처치 시 체력 30 회복, 공격 +40%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 혈기공(초성 2 + 대성 3)과 합산 시 적 전투 부대 처치마다 총 체력 35를 회복합니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "녹림 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M1T1",
+    "prerequisites": [
+      "WH Greenwood Initiate"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 감산도법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M1T2",
+    "prerequisites": [
+      "WH Greenwood M1T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 감산도법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M2T1",
+    "prerequisites": [
+      "WH Greenwood M1T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 개산부법 초성: 험지 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M2T2",
+    "prerequisites": [
+      "WH Greenwood M2T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 개산부법 대성: 험지 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M3T1",
+    "prerequisites": [
+      "WH Greenwood M2T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 녹림패도 초성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood M3T2",
+    "prerequisites": [
+      "WH Greenwood M3T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 녹림패도 대성: 공격 +25%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I1T1",
+    "prerequisites": [
+      "WH Greenwood Initiate"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 녹림토납 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I1T2",
+    "prerequisites": [
+      "WH Greenwood I1T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 녹림토납 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I2T1",
+    "prerequisites": [
+      "WH Greenwood I1T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 철포삼 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I2T2",
+    "prerequisites": [
+      "WH Greenwood I2T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 철포삼 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I3T1",
+    "prerequisites": [
+      "WH Greenwood I2T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 거령강체공 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood I3T2",
+    "prerequisites": [
+      "WH Greenwood I3T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 거령강체공 대성: 전투력 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S1T1",
+    "prerequisites": [
+      "WH Greenwood Initiate"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 산림보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S1T2",
+    "prerequisites": [
+      "WH Greenwood S1T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Forest]"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 산림보 대성: 숲 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S2T1",
+    "prerequisites": [
+      "WH Greenwood S1T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Rough terrain] tiles> <when defending>"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 매복결 초성: 험지 방어 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S2T2",
+    "prerequisites": [
+      "WH Greenwood S2T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+8]% Strength <when fighting in [Rough terrain] tiles> <when defending>"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 매복결 대성: 험지 방어 전투력 +8%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S3T1",
+    "prerequisites": [
+      "WH Greenwood S2T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 추적술 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood S3T2",
+    "prerequisites": [
+      "WH Greenwood S3T1"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement",
+      "[+10]% Strength <when fighting in [Rough terrain] tiles>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 추적술 대성: 이동력 +1, 험지 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood Ultimate",
+    "prerequisites": [
+      "WH Greenwood M3T2",
+      "WH Greenwood I3T2",
+      "WH Greenwood S3T2"
+    ],
+    "unitTypes": [
+      "WH Greenwood Disciple"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>",
+      "[+75]% Yield from pillaging tiles",
+      "[+100]% Health from pillaging tiles",
+      "Only available <for units with [WH Greenwood M3T2]>",
+      "Only available <for units with [WH Greenwood I3T2]>",
+      "Only available <for units with [WH Greenwood S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 녹림패왕공: 공격 +25%, 약탈 수입 +75% 곱연산 적용 (녹림 국가 특성 +100%와 결합 시 기본의 3.5배, 총 +250%), 약탈 시 체력 회복량 +100%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 약탈 이동력 면제는 녹림 국가 특성(녹림십팔채)으로 분리되어 있습니다. UnitActionsPillage.kt의 곱연산 산식에 맞춰 2.0 x 1.75 = 3.5배가 되도록 [+75]%를 사용합니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "북해빙궁 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M1T1",
+    "prerequisites": [
+      "WH IcePalace Initiate"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 한빙장 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M1T2",
+    "prerequisites": [
+      "WH IcePalace M1T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when defending>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 한빙장 대성: 방어 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M2T1",
+    "prerequisites": [
+      "WH IcePalace M1T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 빙백검법 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M2T2",
+    "prerequisites": [
+      "WH IcePalace M2T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 빙백검법 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M3T1",
+    "prerequisites": [
+      "WH IcePalace M2T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 현빙지 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace M3T2",
+    "prerequisites": [
+      "WH IcePalace M3T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 현빙지 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I1T1",
+    "prerequisites": [
+      "WH IcePalace Initiate"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 빙심결 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I1T2",
+    "prerequisites": [
+      "WH IcePalace I1T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 빙심결 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I2T1",
+    "prerequisites": [
+      "WH IcePalace I1T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Snow] tiles>"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현음진기 초성: 설원 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I2T2",
+    "prerequisites": [
+      "WH IcePalace I2T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+10]% Strength <when fighting in [Snow] tiles>"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현음진기 대성: 설원 전투력 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I3T1",
+    "prerequisites": [
+      "WH IcePalace I2T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현빙호체공 초성: 원거리 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace I3T2",
+    "prerequisites": [
+      "WH IcePalace I3T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units> <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 현빙호체공 대성: 원거리 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S1T1",
+    "prerequisites": [
+      "WH IcePalace Initiate"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 답설무흔 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S1T2",
+    "prerequisites": [
+      "WH IcePalace S1T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Snow]"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 답설무흔 대성: 설원 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S2T1",
+    "prerequisites": [
+      "WH IcePalace S1T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Tundra]"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 빙영보 초성: 툰드라 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S2T2",
+    "prerequisites": [
+      "WH IcePalace S2T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 빙영보 대성: 이동력 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S3T1",
+    "prerequisites": [
+      "WH IcePalace S2T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when fighting in [Tundra] tiles>"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 설영잠행 초성: 툰드라 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace S3T2",
+    "prerequisites": [
+      "WH IcePalace S3T1"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <when fighting in [Tundra] tiles>"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 설영잠행 대성: 툰드라 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace Ultimate",
+    "prerequisites": [
+      "WH IcePalace M3T2",
+      "WH IcePalace I3T2",
+      "WH IcePalace S3T2"
+    ],
+    "unitTypes": [
+      "WH IcePalace Disciple"
+    ],
+    "uniques": [
+      "[+35]% Strength",
+      "[+60]% Strength <when fighting in [Snow] tiles>",
+      "[+60]% Strength <when fighting in [Tundra] tiles>",
+      "Only available <for units with [WH IcePalace M3T2]>",
+      "Only available <for units with [WH IcePalace I3T2]>",
+      "Only available <for units with [WH IcePalace S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 빙백신장: 전투력 +35%, 설원 전투력 +60%, 툰드라 전투력 +60%. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다. 설원과 툰드라는 상호 배타적인 기본 지형이므로 OR 조건으로 동작하며 두 번 계산되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace Initiate",
+    "prerequisites": [],
+    "unitTypes": [],
+    "uniques": [
+      "This Promotion is free"
+    ],
+    "column": 0,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "남만야수궁 문파원이 생산되거나 시작할 때 자동으로 받는 무료 입문 표식입니다. 유료 승급 횟수와 경험치 비용 계산에 포함되지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M1T1",
+    "prerequisites": [
+      "WH BeastPalace Initiate"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when attacking>"
+    ],
+    "column": 1,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 맹호권 초성: 공격 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M1T2",
+    "prerequisites": [
+      "WH BeastPalace M1T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <when attacking>"
+    ],
+    "column": 2,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 맹호권 대성: 공격 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M2T1",
+    "prerequisites": [
+      "WH BeastPalace M1T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <vs [Melee] units>"
+    ],
+    "column": 3,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 웅왕장 초성: 근접 부대 상대 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M2T2",
+    "prerequisites": [
+      "WH BeastPalace M2T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Melee] units>"
+    ],
+    "column": 4,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 웅왕장 대성: 근접 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M3T1",
+    "prerequisites": [
+      "WH BeastPalace M2T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength <vs [Wounded] units>"
+    ],
+    "column": 5,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 표영조 초성: 부상 적 부대 상대 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace M3T2",
+    "prerequisites": [
+      "WH BeastPalace M3T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ],
+    "column": 6,
+    "row": 0,
+    "civilopediaText": [
+      {
+        "text": "[주력 무학] 표영조 대성: 부상 적 부대 상대 전투력 +30%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I1T1",
+    "prerequisites": [
+      "WH BeastPalace Initiate"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+1] HP when healing"
+    ],
+    "column": 1,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 수왕심법 초성: 휴식 회복 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I1T2",
+    "prerequisites": [
+      "WH BeastPalace I1T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+2] HP when healing"
+    ],
+    "column": 2,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 수왕심법 대성: 휴식 회복 +2. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I2T1",
+    "prerequisites": [
+      "WH BeastPalace I1T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength"
+    ],
+    "column": 3,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 야수호흡 초성: 전투력 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I2T2",
+    "prerequisites": [
+      "WH BeastPalace I2T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% Strength"
+    ],
+    "column": 4,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 야수호흡 대성: 전투력 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I3T1",
+    "prerequisites": [
+      "WH BeastPalace I2T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+3]% Strength <when defending>"
+    ],
+    "column": 5,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만수호체공 초성: 방어 +3%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace I3T2",
+    "prerequisites": [
+      "WH BeastPalace I3T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "column": 6,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[내공과 호신] 만수호체공 대성: 방어 +20%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S1T1",
+    "prerequisites": [
+      "WH BeastPalace Initiate"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "column": 1,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 밀림보 초성: 시야 +1. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S1T2",
+    "prerequisites": [
+      "WH BeastPalace S1T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "Double movement in [Jungle]"
+    ],
+    "column": 2,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 밀림보 대성: 정글 이동 효율 개선 (산악 통과 아님). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S2T1",
+    "prerequisites": [
+      "WH BeastPalace S1T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+5]% XP gained from combat"
+    ],
+    "column": 3,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 야수교감 초성: 전투 경험치 획득 +5%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S2T2",
+    "prerequisites": [
+      "WH BeastPalace S2T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+10]% XP gained from combat"
+    ],
+    "column": 4,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 야수교감 대성: 전투 경험치 획득 +10%. 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S3T1",
+    "prerequisites": [
+      "WH BeastPalace S2T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+15]% to Flank Attack bonuses"
+    ],
+    "column": 5,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 군수합격술 초성: 기본 협공 보너스 +15% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace S3T2",
+    "prerequisites": [
+      "WH BeastPalace S3T1"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+45]% to Flank Attack bonuses"
+    ],
+    "column": 6,
+    "row": 2,
+    "civilopediaText": [
+      {
+        "text": "[기동과 보조] 군수합격술 대성: 기본 협공 보너스 +45% 강화 (고정 전투력이 아닌 협공 배율 보너스). 앞선 승급과 효과가 누적됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace Ultimate",
+    "prerequisites": [
+      "WH BeastPalace M3T2",
+      "WH BeastPalace I3T2",
+      "WH BeastPalace S3T2"
+    ],
+    "unitTypes": [
+      "WH BeastPalace Disciple"
+    ],
+    "uniques": [
+      "[+50]% Strength <when fighting in [Rough terrain] tiles>",
+      "[+2] Movement",
+      "Only available <for units with [WH BeastPalace M3T2]>",
+      "Only available <for units with [WH BeastPalace I3T2]>",
+      "Only available <for units with [WH BeastPalace S3T2]>"
+    ],
+    "column": 7,
+    "row": 1,
+    "civilopediaText": [
+      {
+        "text": "[최종 무학] 만수귀원공: 험지 전투력 +50%, 이동력 +2. 주력 무학, 내공과 호신, 기동과 보조 세 분기의 마지막 대성 승급을 모두 습득해야 해금됩니다."
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "isBaseRuleset": false,
+  "author": "Wuxia Promotion Paths",
+  "lastUpdated": "2026-12-13T00:00:00Z",
+  "uniques": [],
+  "constants": {
+    "maxXPfromBarbarians": 60
+  }
+}

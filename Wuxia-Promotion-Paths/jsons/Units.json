@@ -1,0 +1,3897 @@
+[
+  {
+    "name": "WH Shaolin Basic Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Shaolin Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Shaolin Iron Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Shaolin Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Shaolin Steel Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Shaolin Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Shaolin Refined Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Shaolin Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Shaolin Masterwork Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Shaolin Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Shaolin Grandwork Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Shaolin Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Shaolin Supreme Unit",
+    "unitType": "WH Shaolin Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Shaolin",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Shaolin Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "소림사의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Wudang Basic Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Wudang Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Wudang Iron Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Wudang Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Wudang Steel Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Wudang Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Wudang Refined Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Wudang Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Wudang Masterwork Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Wudang Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Wudang Grandwork Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Wudang Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Wudang Supreme Unit",
+    "unitType": "WH Wudang Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Wudang",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Wudang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "무당파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Huashan Basic Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Huashan Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Huashan Iron Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Huashan Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Huashan Steel Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Huashan Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Huashan Refined Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Huashan Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Huashan Masterwork Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Huashan Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Huashan Grandwork Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Huashan Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Huashan Supreme Unit",
+    "unitType": "WH Huashan Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Huashan",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Huashan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "화산파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Zhongnan Basic Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Zhongnan Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Zhongnan Iron Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Zhongnan Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Zhongnan Steel Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Zhongnan Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Zhongnan Refined Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Zhongnan Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Zhongnan Masterwork Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Zhongnan Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Zhongnan Grandwork Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Zhongnan Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Zhongnan Supreme Unit",
+    "unitType": "WH Zhongnan Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Zhongnan",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Zhongnan Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "종남파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Kongtong Basic Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Kongtong Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Kongtong Iron Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Kongtong Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Kongtong Steel Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Kongtong Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Kongtong Refined Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Kongtong Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Kongtong Masterwork Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Kongtong Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Kongtong Grandwork Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Kongtong Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Kongtong Supreme Unit",
+    "unitType": "WH Kongtong Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Kongtong",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Kongtong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "공동파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Kunlun Basic Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Kunlun Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Kunlun Iron Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Kunlun Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Kunlun Steel Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Kunlun Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Kunlun Refined Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Kunlun Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Kunlun Masterwork Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Kunlun Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Kunlun Grandwork Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Kunlun Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Kunlun Supreme Unit",
+    "unitType": "WH Kunlun Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Kunlun",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Kunlun Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "곤륜파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Emei Basic Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Emei",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Emei Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Emei Iron Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Emei",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Emei Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Emei Steel Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Emei",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Emei Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Emei Refined Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Emei",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Emei Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Emei Masterwork Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Emei",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Emei Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Emei Grandwork Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Emei",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Emei Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Emei Supreme Unit",
+    "unitType": "WH Emei Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Emei",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Emei Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "아미파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Qingcheng Basic Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Qingcheng Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Qingcheng Iron Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Qingcheng Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Qingcheng Steel Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Qingcheng Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Qingcheng Refined Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Qingcheng Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Qingcheng Masterwork Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Qingcheng Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Qingcheng Grandwork Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Qingcheng Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Qingcheng Supreme Unit",
+    "unitType": "WH Qingcheng Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Qingcheng",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Qingcheng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "청성파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Diancang Basic Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Diancang Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Diancang Iron Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Diancang Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Diancang Steel Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Diancang Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Diancang Refined Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Diancang Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Diancang Masterwork Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Diancang Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Diancang Grandwork Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Diancang Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Diancang Supreme Unit",
+    "unitType": "WH Diancang Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Diancang",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Diancang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "점창파의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Beggars Basic Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Beggars Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Beggars Iron Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Beggars Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Beggars Steel Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Beggars Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Beggars Refined Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Beggars Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Beggars Masterwork Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Beggars Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Beggars Grandwork Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Beggars Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Beggars Supreme Unit",
+    "unitType": "WH Beggars Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Beggars",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Beggars Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "개방의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Nangong Basic Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Nangong Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Nangong Iron Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Nangong Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Nangong Steel Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Nangong Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Nangong Refined Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Nangong Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Nangong Masterwork Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Nangong Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Nangong Grandwork Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Nangong Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Nangong Supreme Unit",
+    "unitType": "WH Nangong Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Nangong",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Nangong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남궁세가의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Tang Basic Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 5,
+    "uniqueTo": "WH Tang",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "upgradesTo": "WH Tang Iron Unit",
+    "obsoleteTech": "Iron Working",
+    "rangedStrength": 8,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Iron Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 9,
+    "uniqueTo": "WH Tang",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Tang Steel Unit",
+    "obsoleteTech": "Steel",
+    "rangedStrength": 14,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Steel Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 13,
+    "uniqueTo": "WH Tang",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Tang Refined Unit",
+    "obsoleteTech": "Gunpowder",
+    "rangedStrength": 21,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Refined Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 15,
+    "uniqueTo": "WH Tang",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Tang Masterwork Unit",
+    "obsoleteTech": "Rifling",
+    "rangedStrength": 24,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Masterwork Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Tang",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Tang Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts",
+    "rangedStrength": 34,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Grandwork Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 31,
+    "uniqueTo": "WH Tang",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Tang Supreme Unit",
+    "obsoleteTech": "Plastics",
+    "rangedStrength": 50,
+    "range": 2
+  },
+  {
+    "name": "WH Tang Supreme Unit",
+    "unitType": "WH Tang Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 43,
+    "uniqueTo": "WH Tang",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Tang Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "사천당가의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      },
+      {
+        "text": "사천당가 문파원은 기본 사거리 2의 원거리 암기 부대입니다. 자체적으로 도시를 점령할 수 없으므로 일반 근접 부대가 별도로 필요합니다."
+      }
+    ],
+    "requiredTech": "Plastics",
+    "rangedStrength": 70,
+    "range": 2
+  },
+  {
+    "name": "WH Peng Basic Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Peng",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Peng Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Peng Iron Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Peng",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Peng Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Peng Steel Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Peng",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Peng Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Peng Refined Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Peng",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Peng Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Peng Masterwork Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Peng",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Peng Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Peng Grandwork Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Peng",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Peng Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Peng Supreme Unit",
+    "unitType": "WH Peng Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Peng",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Peng Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "하북팽가의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Zhuge Basic Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Zhuge Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Zhuge Iron Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Zhuge Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Zhuge Steel Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Zhuge Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Zhuge Refined Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Zhuge Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Zhuge Masterwork Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Zhuge Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Zhuge Grandwork Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Zhuge Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Zhuge Supreme Unit",
+    "unitType": "WH Zhuge Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Zhuge",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Zhuge Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "제갈세가의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Murong Basic Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Murong",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Murong Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Murong Iron Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Murong",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Murong Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Murong Steel Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Murong",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Murong Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Murong Refined Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Murong",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Murong Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Murong Masterwork Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Murong",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Murong Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Murong Grandwork Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Murong",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Murong Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Murong Supreme Unit",
+    "unitType": "WH Murong Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Murong",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Murong Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "모용세가의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH HeavenlyDemon Basic Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH HeavenlyDemon Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH HeavenlyDemon Iron Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH HeavenlyDemon Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH HeavenlyDemon Steel Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH HeavenlyDemon Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH HeavenlyDemon Refined Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH HeavenlyDemon Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH HeavenlyDemon Masterwork Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH HeavenlyDemon Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH HeavenlyDemon Grandwork Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH HeavenlyDemon Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH HeavenlyDemon Supreme Unit",
+    "unitType": "WH HeavenlyDemon Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH HeavenlyDemon",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH HeavenlyDemon Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "마교의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH BloodCult Basic Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH BloodCult Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH BloodCult Iron Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH BloodCult Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH BloodCult Steel Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH BloodCult Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH BloodCult Refined Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH BloodCult Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH BloodCult Masterwork Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH BloodCult Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH BloodCult Grandwork Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH BloodCult Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH BloodCult Supreme Unit",
+    "unitType": "WH BloodCult Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH BloodCult",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH BloodCult Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "혈교의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH Greenwood Basic Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH Greenwood Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH Greenwood Iron Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH Greenwood Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH Greenwood Steel Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH Greenwood Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH Greenwood Refined Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH Greenwood Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH Greenwood Masterwork Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH Greenwood Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH Greenwood Grandwork Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH Greenwood Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH Greenwood Supreme Unit",
+    "unitType": "WH Greenwood Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH Greenwood",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH Greenwood Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "녹림의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH IcePalace Basic Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH IcePalace Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH IcePalace Iron Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH IcePalace Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH IcePalace Steel Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH IcePalace Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH IcePalace Refined Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH IcePalace Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH IcePalace Masterwork Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH IcePalace Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH IcePalace Grandwork Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH IcePalace Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH IcePalace Supreme Unit",
+    "unitType": "WH IcePalace Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH IcePalace",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH IcePalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  },
+  {
+    "name": "WH BeastPalace Basic Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Warrior",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 1단계 장비 부대(문파원)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "upgradesTo": "WH BeastPalace Iron Unit",
+    "obsoleteTech": "Iron Working"
+  },
+  {
+    "name": "WH BeastPalace Iron Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 75,
+    "movement": 2,
+    "strength": 14,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Swordsman",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 2단계 장비 부대(철제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Iron Working",
+    "upgradesTo": "WH BeastPalace Steel Unit",
+    "obsoleteTech": "Steel"
+  },
+  {
+    "name": "WH BeastPalace Steel Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 120,
+    "movement": 2,
+    "strength": 21,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 3단계 장비 부대(강철무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Steel",
+    "upgradesTo": "WH BeastPalace Refined Unit",
+    "obsoleteTech": "Gunpowder"
+  },
+  {
+    "name": "WH BeastPalace Refined Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 150,
+    "movement": 2,
+    "strength": 24,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Musketman",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 4단계 장비 부대(정련무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "WH BeastPalace Masterwork Unit",
+    "obsoleteTech": "Rifling"
+  },
+  {
+    "name": "WH BeastPalace Masterwork Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 225,
+    "movement": 2,
+    "strength": 34,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Rifleman",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 5단계 장비 부대(명장무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Rifling",
+    "upgradesTo": "WH BeastPalace Grandwork Unit",
+    "obsoleteTech": "Replaceable Parts"
+  },
+  {
+    "name": "WH BeastPalace Grandwork Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 320,
+    "movement": 2,
+    "strength": 50,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Great War Infantry",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 6단계 장비 부대(극제무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "WH BeastPalace Supreme Unit",
+    "obsoleteTech": "Plastics"
+  },
+  {
+    "name": "WH BeastPalace Supreme Unit",
+    "unitType": "WH BeastPalace Disciple",
+    "cost": 375,
+    "movement": 2,
+    "strength": 70,
+    "uniqueTo": "WH BeastPalace",
+    "replaces": "Infantry",
+    "promotions": [
+      "WH BeastPalace Initiate"
+    ],
+    "uniques": [
+      "[+25]% XP gained from combat",
+      "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁의 7단계 장비 부대(신병무장대)입니다. 과학기술은 장비 단계만 올리며 상급 무공을 자동 부여하지 않습니다."
+      },
+      {
+        "text": "기존 부대를 금으로 업그레이드하면 경험치와 습득한 무공을 유지합니다. 새로 생산한 부대는 무료 입문 표식만 가지고 시작합니다."
+      }
+    ],
+    "requiredTech": "Plastics"
+  }
+]
