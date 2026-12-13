@@ -1,0 +1,4128 @@
+game.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+NationIcons/WH Shaolin
+  rotate: false
+  xy: 2, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Shaolin Disciple
+  rotate: false
+  xy: 70, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Basic Unit
+  rotate: false
+  xy: 138, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Iron Unit
+  rotate: false
+  xy: 138, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Steel Unit
+  rotate: false
+  xy: 206, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Refined Unit
+  rotate: false
+  xy: 206, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Masterwork Unit
+  rotate: false
+  xy: 274, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Grandwork Unit
+  rotate: false
+  xy: 274, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Shaolin Supreme Unit
+  rotate: false
+  xy: 274, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin Initiate
+  rotate: false
+  xy: 342, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M1T1
+  rotate: false
+  xy: 410, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M1T2
+  rotate: false
+  xy: 478, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M2T1
+  rotate: false
+  xy: 546, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M2T2
+  rotate: false
+  xy: 614, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M3T1
+  rotate: false
+  xy: 682, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin M3T2
+  rotate: false
+  xy: 750, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I1T1
+  rotate: false
+  xy: 818, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I1T2
+  rotate: false
+  xy: 886, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I2T1
+  rotate: false
+  xy: 954, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I2T2
+  rotate: false
+  xy: 1022, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I3T1
+  rotate: false
+  xy: 1090, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin I3T2
+  rotate: false
+  xy: 1158, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S1T1
+  rotate: false
+  xy: 1226, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S1T2
+  rotate: false
+  xy: 1294, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S2T1
+  rotate: false
+  xy: 1362, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S2T2
+  rotate: false
+  xy: 1430, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S3T1
+  rotate: false
+  xy: 1498, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin S3T2
+  rotate: false
+  xy: 1566, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Shaolin Ultimate
+  rotate: false
+  xy: 1634, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Wudang
+  rotate: false
+  xy: 1702, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Wudang Disciple
+  rotate: false
+  xy: 1770, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Basic Unit
+  rotate: false
+  xy: 1838, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Iron Unit
+  rotate: false
+  xy: 1838, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Steel Unit
+  rotate: false
+  xy: 1906, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Refined Unit
+  rotate: false
+  xy: 1906, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Masterwork Unit
+  rotate: false
+  xy: 1974, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Grandwork Unit
+  rotate: false
+  xy: 1974, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Wudang Supreme Unit
+  rotate: false
+  xy: 1974, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang Initiate
+  rotate: false
+  xy: 2, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M1T1
+  rotate: false
+  xy: 70, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M1T2
+  rotate: false
+  xy: 138, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M2T1
+  rotate: false
+  xy: 206, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M2T2
+  rotate: false
+  xy: 274, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M3T1
+  rotate: false
+  xy: 342, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang M3T2
+  rotate: false
+  xy: 410, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I1T1
+  rotate: false
+  xy: 478, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I1T2
+  rotate: false
+  xy: 546, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I2T1
+  rotate: false
+  xy: 614, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I2T2
+  rotate: false
+  xy: 682, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I3T1
+  rotate: false
+  xy: 750, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang I3T2
+  rotate: false
+  xy: 818, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S1T1
+  rotate: false
+  xy: 886, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S1T2
+  rotate: false
+  xy: 954, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S2T1
+  rotate: false
+  xy: 1022, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S2T2
+  rotate: false
+  xy: 1090, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S3T1
+  rotate: false
+  xy: 1158, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang S3T2
+  rotate: false
+  xy: 1226, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Wudang Ultimate
+  rotate: false
+  xy: 1294, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Huashan
+  rotate: false
+  xy: 1362, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Huashan Disciple
+  rotate: false
+  xy: 1430, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Basic Unit
+  rotate: false
+  xy: 1498, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Iron Unit
+  rotate: false
+  xy: 1498, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Steel Unit
+  rotate: false
+  xy: 1566, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Refined Unit
+  rotate: false
+  xy: 1566, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Masterwork Unit
+  rotate: false
+  xy: 1634, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Grandwork Unit
+  rotate: false
+  xy: 1634, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Huashan Supreme Unit
+  rotate: false
+  xy: 1634, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan Initiate
+  rotate: false
+  xy: 1702, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M1T1
+  rotate: false
+  xy: 1770, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M1T2
+  rotate: false
+  xy: 1838, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M2T1
+  rotate: false
+  xy: 1906, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M2T2
+  rotate: false
+  xy: 1974, 70
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M3T1
+  rotate: false
+  xy: 2, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan M3T2
+  rotate: false
+  xy: 70, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I1T1
+  rotate: false
+  xy: 138, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I1T2
+  rotate: false
+  xy: 206, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I2T1
+  rotate: false
+  xy: 274, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I2T2
+  rotate: false
+  xy: 342, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I3T1
+  rotate: false
+  xy: 410, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan I3T2
+  rotate: false
+  xy: 478, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S1T1
+  rotate: false
+  xy: 546, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S1T2
+  rotate: false
+  xy: 614, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S2T1
+  rotate: false
+  xy: 682, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S2T2
+  rotate: false
+  xy: 750, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S3T1
+  rotate: false
+  xy: 818, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan S3T2
+  rotate: false
+  xy: 886, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Huashan Ultimate
+  rotate: false
+  xy: 954, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Zhongnan
+  rotate: false
+  xy: 1022, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Zhongnan Disciple
+  rotate: false
+  xy: 1090, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Basic Unit
+  rotate: false
+  xy: 1158, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Iron Unit
+  rotate: false
+  xy: 1158, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Steel Unit
+  rotate: false
+  xy: 1226, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Refined Unit
+  rotate: false
+  xy: 1226, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Masterwork Unit
+  rotate: false
+  xy: 1294, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Grandwork Unit
+  rotate: false
+  xy: 1294, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhongnan Supreme Unit
+  rotate: false
+  xy: 1294, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan Initiate
+  rotate: false
+  xy: 1362, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M1T1
+  rotate: false
+  xy: 1430, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M1T2
+  rotate: false
+  xy: 1498, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M2T1
+  rotate: false
+  xy: 1566, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M2T2
+  rotate: false
+  xy: 1634, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M3T1
+  rotate: false
+  xy: 1702, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan M3T2
+  rotate: false
+  xy: 1770, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I1T1
+  rotate: false
+  xy: 1838, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I1T2
+  rotate: false
+  xy: 1906, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I2T1
+  rotate: false
+  xy: 1974, 138
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I2T2
+  rotate: false
+  xy: 2, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I3T1
+  rotate: false
+  xy: 70, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan I3T2
+  rotate: false
+  xy: 138, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S1T1
+  rotate: false
+  xy: 206, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S1T2
+  rotate: false
+  xy: 274, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S2T1
+  rotate: false
+  xy: 342, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S2T2
+  rotate: false
+  xy: 410, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S3T1
+  rotate: false
+  xy: 478, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan S3T2
+  rotate: false
+  xy: 546, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhongnan Ultimate
+  rotate: false
+  xy: 614, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Kongtong
+  rotate: false
+  xy: 682, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Kongtong Disciple
+  rotate: false
+  xy: 750, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Basic Unit
+  rotate: false
+  xy: 818, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Iron Unit
+  rotate: false
+  xy: 818, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Steel Unit
+  rotate: false
+  xy: 886, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Refined Unit
+  rotate: false
+  xy: 886, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Masterwork Unit
+  rotate: false
+  xy: 954, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Grandwork Unit
+  rotate: false
+  xy: 954, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kongtong Supreme Unit
+  rotate: false
+  xy: 954, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong Initiate
+  rotate: false
+  xy: 1022, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M1T1
+  rotate: false
+  xy: 1090, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M1T2
+  rotate: false
+  xy: 1158, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M2T1
+  rotate: false
+  xy: 1226, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M2T2
+  rotate: false
+  xy: 1294, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M3T1
+  rotate: false
+  xy: 1362, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong M3T2
+  rotate: false
+  xy: 1430, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I1T1
+  rotate: false
+  xy: 1498, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I1T2
+  rotate: false
+  xy: 1566, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I2T1
+  rotate: false
+  xy: 1634, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I2T2
+  rotate: false
+  xy: 1702, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I3T1
+  rotate: false
+  xy: 1770, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong I3T2
+  rotate: false
+  xy: 1838, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S1T1
+  rotate: false
+  xy: 1906, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S1T2
+  rotate: false
+  xy: 1974, 206
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S2T1
+  rotate: false
+  xy: 2, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S2T2
+  rotate: false
+  xy: 70, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S3T1
+  rotate: false
+  xy: 138, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong S3T2
+  rotate: false
+  xy: 206, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kongtong Ultimate
+  rotate: false
+  xy: 274, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Kunlun
+  rotate: false
+  xy: 342, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Kunlun Disciple
+  rotate: false
+  xy: 410, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Basic Unit
+  rotate: false
+  xy: 478, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Iron Unit
+  rotate: false
+  xy: 478, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Steel Unit
+  rotate: false
+  xy: 546, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Refined Unit
+  rotate: false
+  xy: 546, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Masterwork Unit
+  rotate: false
+  xy: 614, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Grandwork Unit
+  rotate: false
+  xy: 614, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Kunlun Supreme Unit
+  rotate: false
+  xy: 614, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun Initiate
+  rotate: false
+  xy: 682, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M1T1
+  rotate: false
+  xy: 750, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M1T2
+  rotate: false
+  xy: 818, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M2T1
+  rotate: false
+  xy: 886, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M2T2
+  rotate: false
+  xy: 954, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M3T1
+  rotate: false
+  xy: 1022, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun M3T2
+  rotate: false
+  xy: 1090, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I1T1
+  rotate: false
+  xy: 1158, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I1T2
+  rotate: false
+  xy: 1226, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I2T1
+  rotate: false
+  xy: 1294, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I2T2
+  rotate: false
+  xy: 1362, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I3T1
+  rotate: false
+  xy: 1430, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun I3T2
+  rotate: false
+  xy: 1498, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S1T1
+  rotate: false
+  xy: 1566, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S1T2
+  rotate: false
+  xy: 1634, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S2T1
+  rotate: false
+  xy: 1702, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S2T2
+  rotate: false
+  xy: 1770, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S3T1
+  rotate: false
+  xy: 1838, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun S3T2
+  rotate: false
+  xy: 1906, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Kunlun Ultimate
+  rotate: false
+  xy: 1974, 274
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Emei
+  rotate: false
+  xy: 2, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Emei Disciple
+  rotate: false
+  xy: 70, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Basic Unit
+  rotate: false
+  xy: 138, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Iron Unit
+  rotate: false
+  xy: 138, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Steel Unit
+  rotate: false
+  xy: 206, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Refined Unit
+  rotate: false
+  xy: 206, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Masterwork Unit
+  rotate: false
+  xy: 274, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Grandwork Unit
+  rotate: false
+  xy: 274, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Emei Supreme Unit
+  rotate: false
+  xy: 274, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei Initiate
+  rotate: false
+  xy: 342, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M1T1
+  rotate: false
+  xy: 410, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M1T2
+  rotate: false
+  xy: 478, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M2T1
+  rotate: false
+  xy: 546, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M2T2
+  rotate: false
+  xy: 614, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M3T1
+  rotate: false
+  xy: 682, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei M3T2
+  rotate: false
+  xy: 750, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I1T1
+  rotate: false
+  xy: 818, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I1T2
+  rotate: false
+  xy: 886, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I2T1
+  rotate: false
+  xy: 954, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I2T2
+  rotate: false
+  xy: 1022, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I3T1
+  rotate: false
+  xy: 1090, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei I3T2
+  rotate: false
+  xy: 1158, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S1T1
+  rotate: false
+  xy: 1226, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S1T2
+  rotate: false
+  xy: 1294, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S2T1
+  rotate: false
+  xy: 1362, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S2T2
+  rotate: false
+  xy: 1430, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S3T1
+  rotate: false
+  xy: 1498, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei S3T2
+  rotate: false
+  xy: 1566, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Emei Ultimate
+  rotate: false
+  xy: 1634, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Qingcheng
+  rotate: false
+  xy: 1702, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Qingcheng Disciple
+  rotate: false
+  xy: 1770, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Basic Unit
+  rotate: false
+  xy: 1838, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Iron Unit
+  rotate: false
+  xy: 1838, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Steel Unit
+  rotate: false
+  xy: 1906, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Refined Unit
+  rotate: false
+  xy: 1906, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Masterwork Unit
+  rotate: false
+  xy: 1974, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Grandwork Unit
+  rotate: false
+  xy: 1974, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Qingcheng Supreme Unit
+  rotate: false
+  xy: 1974, 342
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng Initiate
+  rotate: false
+  xy: 2, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M1T1
+  rotate: false
+  xy: 70, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M1T2
+  rotate: false
+  xy: 138, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M2T1
+  rotate: false
+  xy: 206, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M2T2
+  rotate: false
+  xy: 274, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M3T1
+  rotate: false
+  xy: 342, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng M3T2
+  rotate: false
+  xy: 410, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I1T1
+  rotate: false
+  xy: 478, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I1T2
+  rotate: false
+  xy: 546, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I2T1
+  rotate: false
+  xy: 614, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I2T2
+  rotate: false
+  xy: 682, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I3T1
+  rotate: false
+  xy: 750, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng I3T2
+  rotate: false
+  xy: 818, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S1T1
+  rotate: false
+  xy: 886, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S1T2
+  rotate: false
+  xy: 954, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S2T1
+  rotate: false
+  xy: 1022, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S2T2
+  rotate: false
+  xy: 1090, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S3T1
+  rotate: false
+  xy: 1158, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng S3T2
+  rotate: false
+  xy: 1226, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Qingcheng Ultimate
+  rotate: false
+  xy: 1294, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Diancang
+  rotate: false
+  xy: 1362, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Diancang Disciple
+  rotate: false
+  xy: 1430, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Basic Unit
+  rotate: false
+  xy: 1498, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Iron Unit
+  rotate: false
+  xy: 1498, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Steel Unit
+  rotate: false
+  xy: 1566, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Refined Unit
+  rotate: false
+  xy: 1566, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Masterwork Unit
+  rotate: false
+  xy: 1634, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Grandwork Unit
+  rotate: false
+  xy: 1634, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Diancang Supreme Unit
+  rotate: false
+  xy: 1634, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang Initiate
+  rotate: false
+  xy: 1702, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M1T1
+  rotate: false
+  xy: 1770, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M1T2
+  rotate: false
+  xy: 1838, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M2T1
+  rotate: false
+  xy: 1906, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M2T2
+  rotate: false
+  xy: 1974, 410
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M3T1
+  rotate: false
+  xy: 2, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang M3T2
+  rotate: false
+  xy: 70, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I1T1
+  rotate: false
+  xy: 138, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I1T2
+  rotate: false
+  xy: 206, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I2T1
+  rotate: false
+  xy: 274, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I2T2
+  rotate: false
+  xy: 342, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I3T1
+  rotate: false
+  xy: 410, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang I3T2
+  rotate: false
+  xy: 478, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S1T1
+  rotate: false
+  xy: 546, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S1T2
+  rotate: false
+  xy: 614, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S2T1
+  rotate: false
+  xy: 682, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S2T2
+  rotate: false
+  xy: 750, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S3T1
+  rotate: false
+  xy: 818, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang S3T2
+  rotate: false
+  xy: 886, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Diancang Ultimate
+  rotate: false
+  xy: 954, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Beggars
+  rotate: false
+  xy: 1022, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Beggars Disciple
+  rotate: false
+  xy: 1090, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Basic Unit
+  rotate: false
+  xy: 1158, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Iron Unit
+  rotate: false
+  xy: 1158, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Steel Unit
+  rotate: false
+  xy: 1226, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Refined Unit
+  rotate: false
+  xy: 1226, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Masterwork Unit
+  rotate: false
+  xy: 1294, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Grandwork Unit
+  rotate: false
+  xy: 1294, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Beggars Supreme Unit
+  rotate: false
+  xy: 1294, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars Initiate
+  rotate: false
+  xy: 1362, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M1T1
+  rotate: false
+  xy: 1430, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M1T2
+  rotate: false
+  xy: 1498, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M2T1
+  rotate: false
+  xy: 1566, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M2T2
+  rotate: false
+  xy: 1634, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M3T1
+  rotate: false
+  xy: 1702, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars M3T2
+  rotate: false
+  xy: 1770, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I1T1
+  rotate: false
+  xy: 1838, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I1T2
+  rotate: false
+  xy: 1906, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I2T1
+  rotate: false
+  xy: 1974, 478
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I2T2
+  rotate: false
+  xy: 2, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I3T1
+  rotate: false
+  xy: 70, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars I3T2
+  rotate: false
+  xy: 138, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S1T1
+  rotate: false
+  xy: 206, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S1T2
+  rotate: false
+  xy: 274, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S2T1
+  rotate: false
+  xy: 342, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S2T2
+  rotate: false
+  xy: 410, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S3T1
+  rotate: false
+  xy: 478, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars S3T2
+  rotate: false
+  xy: 546, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Beggars Ultimate
+  rotate: false
+  xy: 614, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Nangong
+  rotate: false
+  xy: 682, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Nangong Disciple
+  rotate: false
+  xy: 750, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Basic Unit
+  rotate: false
+  xy: 818, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Iron Unit
+  rotate: false
+  xy: 818, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Steel Unit
+  rotate: false
+  xy: 886, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Refined Unit
+  rotate: false
+  xy: 886, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Masterwork Unit
+  rotate: false
+  xy: 954, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Grandwork Unit
+  rotate: false
+  xy: 954, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Nangong Supreme Unit
+  rotate: false
+  xy: 954, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong Initiate
+  rotate: false
+  xy: 1022, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M1T1
+  rotate: false
+  xy: 1090, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M1T2
+  rotate: false
+  xy: 1158, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M2T1
+  rotate: false
+  xy: 1226, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M2T2
+  rotate: false
+  xy: 1294, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M3T1
+  rotate: false
+  xy: 1362, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong M3T2
+  rotate: false
+  xy: 1430, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I1T1
+  rotate: false
+  xy: 1498, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I1T2
+  rotate: false
+  xy: 1566, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I2T1
+  rotate: false
+  xy: 1634, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I2T2
+  rotate: false
+  xy: 1702, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I3T1
+  rotate: false
+  xy: 1770, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong I3T2
+  rotate: false
+  xy: 1838, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S1T1
+  rotate: false
+  xy: 1906, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S1T2
+  rotate: false
+  xy: 1974, 546
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S2T1
+  rotate: false
+  xy: 2, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S2T2
+  rotate: false
+  xy: 70, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S3T1
+  rotate: false
+  xy: 138, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong S3T2
+  rotate: false
+  xy: 206, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Nangong Ultimate
+  rotate: false
+  xy: 274, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Tang
+  rotate: false
+  xy: 342, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Tang Disciple
+  rotate: false
+  xy: 410, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Basic Unit
+  rotate: false
+  xy: 478, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Iron Unit
+  rotate: false
+  xy: 478, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Steel Unit
+  rotate: false
+  xy: 546, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Refined Unit
+  rotate: false
+  xy: 546, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Masterwork Unit
+  rotate: false
+  xy: 614, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Grandwork Unit
+  rotate: false
+  xy: 614, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Tang Supreme Unit
+  rotate: false
+  xy: 614, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang Initiate
+  rotate: false
+  xy: 682, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M1T1
+  rotate: false
+  xy: 750, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M1T2
+  rotate: false
+  xy: 818, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M2T1
+  rotate: false
+  xy: 886, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M2T2
+  rotate: false
+  xy: 954, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M3T1
+  rotate: false
+  xy: 1022, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang M3T2
+  rotate: false
+  xy: 1090, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I1T1
+  rotate: false
+  xy: 1158, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I1T2
+  rotate: false
+  xy: 1226, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I2T1
+  rotate: false
+  xy: 1294, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I2T2
+  rotate: false
+  xy: 1362, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I3T1
+  rotate: false
+  xy: 1430, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang I3T2
+  rotate: false
+  xy: 1498, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S1T1
+  rotate: false
+  xy: 1566, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S1T2
+  rotate: false
+  xy: 1634, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S2T1
+  rotate: false
+  xy: 1702, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S2T2
+  rotate: false
+  xy: 1770, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S3T1
+  rotate: false
+  xy: 1838, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang S3T2
+  rotate: false
+  xy: 1906, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Tang Ultimate
+  rotate: false
+  xy: 1974, 614
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Peng
+  rotate: false
+  xy: 2, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Peng Disciple
+  rotate: false
+  xy: 70, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Basic Unit
+  rotate: false
+  xy: 138, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Iron Unit
+  rotate: false
+  xy: 138, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Steel Unit
+  rotate: false
+  xy: 206, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Refined Unit
+  rotate: false
+  xy: 206, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Masterwork Unit
+  rotate: false
+  xy: 274, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Grandwork Unit
+  rotate: false
+  xy: 274, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Peng Supreme Unit
+  rotate: false
+  xy: 274, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng Initiate
+  rotate: false
+  xy: 342, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M1T1
+  rotate: false
+  xy: 410, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M1T2
+  rotate: false
+  xy: 478, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M2T1
+  rotate: false
+  xy: 546, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M2T2
+  rotate: false
+  xy: 614, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M3T1
+  rotate: false
+  xy: 682, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng M3T2
+  rotate: false
+  xy: 750, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I1T1
+  rotate: false
+  xy: 818, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I1T2
+  rotate: false
+  xy: 886, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I2T1
+  rotate: false
+  xy: 954, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I2T2
+  rotate: false
+  xy: 1022, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I3T1
+  rotate: false
+  xy: 1090, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng I3T2
+  rotate: false
+  xy: 1158, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S1T1
+  rotate: false
+  xy: 1226, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S1T2
+  rotate: false
+  xy: 1294, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S2T1
+  rotate: false
+  xy: 1362, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S2T2
+  rotate: false
+  xy: 1430, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S3T1
+  rotate: false
+  xy: 1498, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng S3T2
+  rotate: false
+  xy: 1566, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Peng Ultimate
+  rotate: false
+  xy: 1634, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Zhuge
+  rotate: false
+  xy: 1702, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Zhuge Disciple
+  rotate: false
+  xy: 1770, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Basic Unit
+  rotate: false
+  xy: 1838, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Iron Unit
+  rotate: false
+  xy: 1838, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Steel Unit
+  rotate: false
+  xy: 1906, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Refined Unit
+  rotate: false
+  xy: 1906, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Masterwork Unit
+  rotate: false
+  xy: 1974, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Grandwork Unit
+  rotate: false
+  xy: 1974, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Zhuge Supreme Unit
+  rotate: false
+  xy: 1974, 682
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge Initiate
+  rotate: false
+  xy: 2, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M1T1
+  rotate: false
+  xy: 70, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M1T2
+  rotate: false
+  xy: 138, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M2T1
+  rotate: false
+  xy: 206, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M2T2
+  rotate: false
+  xy: 274, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M3T1
+  rotate: false
+  xy: 342, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge M3T2
+  rotate: false
+  xy: 410, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I1T1
+  rotate: false
+  xy: 478, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I1T2
+  rotate: false
+  xy: 546, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I2T1
+  rotate: false
+  xy: 614, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I2T2
+  rotate: false
+  xy: 682, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I3T1
+  rotate: false
+  xy: 750, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge I3T2
+  rotate: false
+  xy: 818, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S1T1
+  rotate: false
+  xy: 886, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S1T2
+  rotate: false
+  xy: 954, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S2T1
+  rotate: false
+  xy: 1022, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S2T2
+  rotate: false
+  xy: 1090, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S3T1
+  rotate: false
+  xy: 1158, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge S3T2
+  rotate: false
+  xy: 1226, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Zhuge Ultimate
+  rotate: false
+  xy: 1294, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Murong
+  rotate: false
+  xy: 1362, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Murong Disciple
+  rotate: false
+  xy: 1430, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Basic Unit
+  rotate: false
+  xy: 1498, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Iron Unit
+  rotate: false
+  xy: 1498, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Steel Unit
+  rotate: false
+  xy: 1566, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Refined Unit
+  rotate: false
+  xy: 1566, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Masterwork Unit
+  rotate: false
+  xy: 1634, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Grandwork Unit
+  rotate: false
+  xy: 1634, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Murong Supreme Unit
+  rotate: false
+  xy: 1634, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong Initiate
+  rotate: false
+  xy: 1702, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M1T1
+  rotate: false
+  xy: 1770, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M1T2
+  rotate: false
+  xy: 1838, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M2T1
+  rotate: false
+  xy: 1906, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M2T2
+  rotate: false
+  xy: 1974, 750
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M3T1
+  rotate: false
+  xy: 2, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong M3T2
+  rotate: false
+  xy: 70, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I1T1
+  rotate: false
+  xy: 138, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I1T2
+  rotate: false
+  xy: 206, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I2T1
+  rotate: false
+  xy: 274, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I2T2
+  rotate: false
+  xy: 342, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I3T1
+  rotate: false
+  xy: 410, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong I3T2
+  rotate: false
+  xy: 478, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S1T1
+  rotate: false
+  xy: 546, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S1T2
+  rotate: false
+  xy: 614, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S2T1
+  rotate: false
+  xy: 682, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S2T2
+  rotate: false
+  xy: 750, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S3T1
+  rotate: false
+  xy: 818, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong S3T2
+  rotate: false
+  xy: 886, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Murong Ultimate
+  rotate: false
+  xy: 954, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH HeavenlyDemon
+  rotate: false
+  xy: 1022, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH HeavenlyDemon Disciple
+  rotate: false
+  xy: 1090, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Basic Unit
+  rotate: false
+  xy: 1158, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Iron Unit
+  rotate: false
+  xy: 1158, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Steel Unit
+  rotate: false
+  xy: 1226, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Refined Unit
+  rotate: false
+  xy: 1226, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Masterwork Unit
+  rotate: false
+  xy: 1294, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Grandwork Unit
+  rotate: false
+  xy: 1294, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH HeavenlyDemon Supreme Unit
+  rotate: false
+  xy: 1294, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon Initiate
+  rotate: false
+  xy: 1362, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M1T1
+  rotate: false
+  xy: 1430, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M1T2
+  rotate: false
+  xy: 1498, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M2T1
+  rotate: false
+  xy: 1566, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M2T2
+  rotate: false
+  xy: 1634, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M3T1
+  rotate: false
+  xy: 1702, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon M3T2
+  rotate: false
+  xy: 1770, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I1T1
+  rotate: false
+  xy: 1838, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I1T2
+  rotate: false
+  xy: 1906, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I2T1
+  rotate: false
+  xy: 1974, 818
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I2T2
+  rotate: false
+  xy: 2, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I3T1
+  rotate: false
+  xy: 70, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon I3T2
+  rotate: false
+  xy: 138, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S1T1
+  rotate: false
+  xy: 206, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S1T2
+  rotate: false
+  xy: 274, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S2T1
+  rotate: false
+  xy: 342, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S2T2
+  rotate: false
+  xy: 410, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S3T1
+  rotate: false
+  xy: 478, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon S3T2
+  rotate: false
+  xy: 546, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH HeavenlyDemon Ultimate
+  rotate: false
+  xy: 614, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH BloodCult
+  rotate: false
+  xy: 682, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH BloodCult Disciple
+  rotate: false
+  xy: 750, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Basic Unit
+  rotate: false
+  xy: 818, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Iron Unit
+  rotate: false
+  xy: 818, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Steel Unit
+  rotate: false
+  xy: 886, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Refined Unit
+  rotate: false
+  xy: 886, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Masterwork Unit
+  rotate: false
+  xy: 954, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Grandwork Unit
+  rotate: false
+  xy: 954, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BloodCult Supreme Unit
+  rotate: false
+  xy: 954, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult Initiate
+  rotate: false
+  xy: 1022, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M1T1
+  rotate: false
+  xy: 1090, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M1T2
+  rotate: false
+  xy: 1158, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M2T1
+  rotate: false
+  xy: 1226, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M2T2
+  rotate: false
+  xy: 1294, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M3T1
+  rotate: false
+  xy: 1362, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult M3T2
+  rotate: false
+  xy: 1430, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I1T1
+  rotate: false
+  xy: 1498, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I1T2
+  rotate: false
+  xy: 1566, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I2T1
+  rotate: false
+  xy: 1634, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I2T2
+  rotate: false
+  xy: 1702, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I3T1
+  rotate: false
+  xy: 1770, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult I3T2
+  rotate: false
+  xy: 1838, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S1T1
+  rotate: false
+  xy: 1906, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S1T2
+  rotate: false
+  xy: 1974, 886
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S2T1
+  rotate: false
+  xy: 2, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S2T2
+  rotate: false
+  xy: 70, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S3T1
+  rotate: false
+  xy: 138, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult S3T2
+  rotate: false
+  xy: 206, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BloodCult Ultimate
+  rotate: false
+  xy: 274, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH Greenwood
+  rotate: false
+  xy: 342, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH Greenwood Disciple
+  rotate: false
+  xy: 410, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Basic Unit
+  rotate: false
+  xy: 478, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Iron Unit
+  rotate: false
+  xy: 478, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Steel Unit
+  rotate: false
+  xy: 546, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Refined Unit
+  rotate: false
+  xy: 546, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Masterwork Unit
+  rotate: false
+  xy: 614, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Grandwork Unit
+  rotate: false
+  xy: 614, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH Greenwood Supreme Unit
+  rotate: false
+  xy: 614, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood Initiate
+  rotate: false
+  xy: 682, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M1T1
+  rotate: false
+  xy: 750, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M1T2
+  rotate: false
+  xy: 818, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M2T1
+  rotate: false
+  xy: 886, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M2T2
+  rotate: false
+  xy: 954, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M3T1
+  rotate: false
+  xy: 1022, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood M3T2
+  rotate: false
+  xy: 1090, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I1T1
+  rotate: false
+  xy: 1158, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I1T2
+  rotate: false
+  xy: 1226, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I2T1
+  rotate: false
+  xy: 1294, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I2T2
+  rotate: false
+  xy: 1362, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I3T1
+  rotate: false
+  xy: 1430, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood I3T2
+  rotate: false
+  xy: 1498, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S1T1
+  rotate: false
+  xy: 1566, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S1T2
+  rotate: false
+  xy: 1634, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S2T1
+  rotate: false
+  xy: 1702, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S2T2
+  rotate: false
+  xy: 1770, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S3T1
+  rotate: false
+  xy: 1838, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood S3T2
+  rotate: false
+  xy: 1906, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH Greenwood Ultimate
+  rotate: false
+  xy: 1974, 954
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH IcePalace
+  rotate: false
+  xy: 2, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH IcePalace Disciple
+  rotate: false
+  xy: 70, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Basic Unit
+  rotate: false
+  xy: 138, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Iron Unit
+  rotate: false
+  xy: 138, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Steel Unit
+  rotate: false
+  xy: 206, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Refined Unit
+  rotate: false
+  xy: 206, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Masterwork Unit
+  rotate: false
+  xy: 274, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Grandwork Unit
+  rotate: false
+  xy: 274, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH IcePalace Supreme Unit
+  rotate: false
+  xy: 274, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace Initiate
+  rotate: false
+  xy: 342, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M1T1
+  rotate: false
+  xy: 410, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M1T2
+  rotate: false
+  xy: 478, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M2T1
+  rotate: false
+  xy: 546, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M2T2
+  rotate: false
+  xy: 614, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M3T1
+  rotate: false
+  xy: 682, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace M3T2
+  rotate: false
+  xy: 750, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I1T1
+  rotate: false
+  xy: 818, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I1T2
+  rotate: false
+  xy: 886, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I2T1
+  rotate: false
+  xy: 954, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I2T2
+  rotate: false
+  xy: 1022, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I3T1
+  rotate: false
+  xy: 1090, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace I3T2
+  rotate: false
+  xy: 1158, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S1T1
+  rotate: false
+  xy: 1226, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S1T2
+  rotate: false
+  xy: 1294, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S2T1
+  rotate: false
+  xy: 1362, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S2T2
+  rotate: false
+  xy: 1430, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S3T1
+  rotate: false
+  xy: 1498, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace S3T2
+  rotate: false
+  xy: 1566, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH IcePalace Ultimate
+  rotate: false
+  xy: 1634, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+NationIcons/WH BeastPalace
+  rotate: false
+  xy: 1702, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitTypeIcons/WH BeastPalace Disciple
+  rotate: false
+  xy: 1770, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Basic Unit
+  rotate: false
+  xy: 1838, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Iron Unit
+  rotate: false
+  xy: 1838, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Steel Unit
+  rotate: false
+  xy: 1906, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Refined Unit
+  rotate: false
+  xy: 1906, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Masterwork Unit
+  rotate: false
+  xy: 1974, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Grandwork Unit
+  rotate: false
+  xy: 1974, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitIcons/WH BeastPalace Supreme Unit
+  rotate: false
+  xy: 1974, 1022
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace Initiate
+  rotate: false
+  xy: 2, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M1T1
+  rotate: false
+  xy: 70, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M1T2
+  rotate: false
+  xy: 138, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M2T1
+  rotate: false
+  xy: 206, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M2T2
+  rotate: false
+  xy: 274, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M3T1
+  rotate: false
+  xy: 342, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace M3T2
+  rotate: false
+  xy: 410, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I1T1
+  rotate: false
+  xy: 478, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I1T2
+  rotate: false
+  xy: 546, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I2T1
+  rotate: false
+  xy: 614, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I2T2
+  rotate: false
+  xy: 682, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I3T1
+  rotate: false
+  xy: 750, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace I3T2
+  rotate: false
+  xy: 818, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S1T1
+  rotate: false
+  xy: 886, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S1T2
+  rotate: false
+  xy: 954, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S2T1
+  rotate: false
+  xy: 1022, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S2T2
+  rotate: false
+  xy: 1090, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S3T1
+  rotate: false
+  xy: 1158, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace S3T2
+  rotate: false
+  xy: 1226, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/WH BeastPalace Ultimate
+  rotate: false
+  xy: 1294, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Training Yard
+  rotate: false
+  xy: 1362, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Inner Hall
+  rotate: false
+  xy: 1430, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Beggars Branch
+  rotate: false
+  xy: 1498, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Demon Court
+  rotate: false
+  xy: 1566, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Emei Relief House
+  rotate: false
+  xy: 1634, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Emei Clinic
+  rotate: false
+  xy: 1702, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+BuildingIcons/WH Tang Mechanism Lab
+  rotate: false
+  xy: 1770, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ImprovementIcons/WH Qingcheng Shrine
+  rotate: false
+  xy: 1838, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ImprovementIcons/WH IcePalace Tundra Farm
+  rotate: false
+  xy: 1906, 1090
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,182 @@
+[
+  {
+    "name": "WH Shaolin Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "소림사 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "무당파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "화산파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "종남파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "공동파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "곤륜파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Emei Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "아미파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "청성파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Diancang Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "점창파 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "개방 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "남궁세가 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "사천당가 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Peng Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "하북팽가 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "제갈세가 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "모용세가 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "마교 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "혈교 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "녹림 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "북해빙궁 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BeastPalace Disciple",
+    "movementType": "Land",
+    "civilopediaText": [
+      {
+        "text": "남만야수궁 전용 문파원 병종입니다. 자기 문파의 20개 고유 승급 체계만 사용하며 일반 병종 승급과 섞이지 않습니다."
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "WH Qingcheng Shrine",
+    "uniqueTo": "WH Qingcheng",
+    "terrainsCanBeBuiltOn": [
+      "Forest"
+    ],
+    "techRequired": "Philosophy",
+    "turnsToBuild": 7,
+    "culture": 2,
+    "science": 1,
+    "uniques": [
+      "Cannot be built on [resource] tiles",
+      "Cannot be built on [Forest] tiles <in tiles adjacent to [WH Qingcheng Shrine] tiles>",
+      "Pillaging this improvement yields approximately [+15 Gold]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "청성파의 고유 시설입니다. 자원이 없는 숲에 숲을 베지 않고 지으며, 문화 +2와 과학 +1을 숲 기본 산출에 더합니다. 다른 청성도관과 인접한 타일에는 지을 수 없습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH IcePalace Tundra Farm",
+    "uniqueTo": "WH IcePalace",
+    "terrainsCanBeBuiltOn": [
+      "Snow",
+      "Tundra"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 7,
+    "uniques": [
+      "[+3 Food, +1 Production] from [Snow] tiles",
+      "[+2 Food, +1 Production] from [Tundra] tiles",
+      "Cannot be built on [Hill] tiles",
+      "Cannot be built on [Mountain] tiles",
+      "Cannot be built on [resource] tiles",
+      "Pillaging this improvement yields approximately [+15 Gold]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "북해빙궁의 고유 시설입니다. 언덕, 산악, 자원이 없는 평지 설원(식량 +3, 생산력 +1)과 평지 툰드라(식량 +2, 생산력 +1)에 건설합니다. 일반 농장으로 취급되지 않아 일반 농장 강화 효과가 중복 적용되지 않습니다."
+      }
+    ]
+  }
+]
