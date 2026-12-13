@@ -1,0 +1,4 @@
+Wuxia Promotion Paths v0.3
+Original mod JSON data, Korean translations, documentation, and procedural icon/sprite artwork: CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Unciv is a separate project. No Unciv executable, base ruleset assets, or third-party illustrations are bundled.

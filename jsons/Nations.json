@@ -1,0 +1,895 @@
+[
+  {
+    "name": "WH Shaolin",
+    "leaderName": "WH Shaolin Leader",
+    "preferredVictoryType": "Cultural",
+    "innerColor": [
+      248,
+      242,
+      222
+    ],
+    "outerColor": [
+      195,
+      150,
+      55
+    ],
+    "uniqueName": "WH Shaolin Trait",
+    "uniqueText": "남는 양의 행복 50%를 문화로 추가 획득하며, 모든 도시의 행복이 1 증가합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "[50]% of excess happiness converted to [Culture]",
+      "[+1 Happiness] [in all cities]"
+    ],
+    "cities": [
+      "WH Shaolin Holding 0",
+      "WH Shaolin Holding 1",
+      "WH Shaolin Holding 2",
+      "WH Shaolin Holding 3",
+      "WH Shaolin Holding 4",
+      "WH Shaolin Holding 5",
+      "WH Shaolin Holding 6",
+      "WH Shaolin Holding 7",
+      "WH Shaolin Holding 8",
+      "WH Shaolin Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "소림사(구파일방) 세력입니다. 국가 특성 '천하의 귀의처'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Wudang",
+    "leaderName": "WH Wudang Leader",
+    "preferredVictoryType": "Scientific",
+    "innerColor": [
+      244,
+      248,
+      250
+    ],
+    "outerColor": [
+      70,
+      150,
+      180
+    ],
+    "uniqueName": "WH Wudang Trait",
+    "uniqueText": "게임 초반부터 도시의 생산력을 과학으로 전환하는 연구 작업을 사용할 수 있으며, 연구 전환 작업의 과학 효율이 50% 증가합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Enables conversion of city production to [Science]",
+      "Production to [Science] conversion in cities changed by [+50]%"
+    ],
+    "cities": [
+      "WH Wudang Holding 0",
+      "WH Wudang Holding 1",
+      "WH Wudang Holding 2",
+      "WH Wudang Holding 3",
+      "WH Wudang Holding 4",
+      "WH Wudang Holding 5",
+      "WH Wudang Holding 6",
+      "WH Wudang Holding 7",
+      "WH Wudang Holding 8",
+      "WH Wudang Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "무당파(구파일방) 세력입니다. 국가 특성 '폐관연구'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Huashan",
+    "leaderName": "WH Huashan Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      252,
+      240,
+      245
+    ],
+    "outerColor": [
+      194,
+      75,
+      117
+    ],
+    "uniqueName": "WH Huashan Trait",
+    "uniqueText": "새로운 사회정책을 채택할 때마다 황금기 2턴을 얻거나 기존 황금기를 2턴 연장합니다(분기 완성 보너스 제외). 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Comment [새로운 사회정책을 채택할 때마다 2턴 황금기 획득 또는 2턴 연장 (분기 완성 보너스 제외)]",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Tradition]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Aristocracy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Legalism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Oligarchy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Landed Elite]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Monarchy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Liberty]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Republic]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Citizenship]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Collective Rule]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Representation]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Meritocracy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Honor]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Warrior Code]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Discipline]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Military Tradition]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Military Caste]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Professional Army]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Piety]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Organized Religion]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Mandate Of Heaven]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Theocracy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Reformation]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Free Religion]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Patronage]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Philantropy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Aesthetics]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Scholasticism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Cultural Diplomacy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Educated Elite]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Commerce]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Naval Tradition]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Trade Unions]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Merchant Navy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Mercantilism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Protectionism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Rationalism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Secularism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Humanism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Free Thought]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Sovereignty]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Scientific Revolution]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Freedom]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Constitution]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Universal Suffrage]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Civil Society]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Free Speech]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Democracy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Autocracy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Populism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Militarism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Fascism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Police State]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Total War]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Order]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [United Front]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Planned Economy]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Nationalism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Socialism]> <hidden from users>",
+      "Empire enters a [2]-turn Golden Age <upon adopting [Communism]> <hidden from users>"
+    ],
+    "cities": [
+      "WH Huashan Holding 0",
+      "WH Huashan Holding 1",
+      "WH Huashan Holding 2",
+      "WH Huashan Holding 3",
+      "WH Huashan Holding 4",
+      "WH Huashan Holding 5",
+      "WH Huashan Holding 6",
+      "WH Huashan Holding 7",
+      "WH Huashan Holding 8",
+      "WH Huashan Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "화산파(구파일방) 세력입니다. 국가 특성 '매화의 부흥'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현. Civ V - Gods & Kings 기본 선택 정책 60종 채택 시 발동하며, 분기 완성 보너스 정책과 비기본 모드 정책은 제외됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhongnan",
+    "leaderName": "WH Zhongnan Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      243,
+      248,
+      241
+    ],
+    "outerColor": [
+      105,
+      140,
+      100
+    ],
+    "uniqueName": "WH Zhongnan Trait",
+    "uniqueText": "수도에 이미 건설된 일반 건물을 다른 도시에서 건설할 때 생산력이 100% 증가합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "[+100]% Production towards any buildings that already exist in the Capital"
+    ],
+    "cities": [
+      "WH Zhongnan Holding 0",
+      "WH Zhongnan Holding 1",
+      "WH Zhongnan Holding 2",
+      "WH Zhongnan Holding 3",
+      "WH Zhongnan Holding 4",
+      "WH Zhongnan Holding 5",
+      "WH Zhongnan Holding 6",
+      "WH Zhongnan Holding 7",
+      "WH Zhongnan Holding 8",
+      "WH Zhongnan Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "종남파(구파일방) 세력입니다. 국가 특성 '본산의 전승'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Kongtong",
+    "leaderName": "WH Kongtong Leader",
+    "preferredVictoryType": "Cultural",
+    "innerColor": [
+      249,
+      244,
+      236
+    ],
+    "outerColor": [
+      160,
+      116,
+      76
+    ],
+    "uniqueName": "WH Kongtong Trait",
+    "uniqueText": "세계 불가사의를 직접 완공하면 해당 도시가 확보 가능한 미소유 타일 3개와 금 100을 즉시 얻습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Gain control over [3] tiles [in this city] <upon constructing [World Wonder]>",
+      "Gain [100] [Gold] <upon constructing [World Wonder]>"
+    ],
+    "cities": [
+      "WH Kongtong Holding 0",
+      "WH Kongtong Holding 1",
+      "WH Kongtong Holding 2",
+      "WH Kongtong Holding 3",
+      "WH Kongtong Holding 4",
+      "WH Kongtong Holding 5",
+      "WH Kongtong Holding 6",
+      "WH Kongtong Holding 7",
+      "WH Kongtong Holding 8",
+      "WH Kongtong Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "공동파(구파일방) 세력입니다. 국가 특성 '석굴의 유산'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Kunlun",
+    "leaderName": "WH Kunlun Leader",
+    "preferredVictoryType": "Scientific",
+    "innerColor": [
+      242,
+      246,
+      252
+    ],
+    "outerColor": [
+      124,
+      145,
+      179
+    ],
+    "uniqueName": "WH Kunlun Trait",
+    "uniqueText": "새로운 자연경관을 발견하면 과학 100을 얻으며(세계 최초 발견 시 총 200), 발견한 자연경관마다 턴당 과학 +2를 얻습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "[+100 Science] for discovering a Natural Wonder (bonus enhanced to [+200 Science] if first to discover it)",
+      "[+2 Science] for every known Natural Wonder"
+    ],
+    "cities": [
+      "WH Kunlun Holding 0",
+      "WH Kunlun Holding 1",
+      "WH Kunlun Holding 2",
+      "WH Kunlun Holding 3",
+      "WH Kunlun Holding 4",
+      "WH Kunlun Holding 5",
+      "WH Kunlun Holding 6",
+      "WH Kunlun Holding 7",
+      "WH Kunlun Holding 8",
+      "WH Kunlun Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "곤륜파(구파일방) 세력입니다. 국가 특성 '선경 탐구'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Hill"
+    ]
+  },
+  {
+    "name": "WH Emei",
+    "leaderName": "WH Emei Leader",
+    "preferredVictoryType": "Cultural",
+    "innerColor": [
+      250,
+      243,
+      250
+    ],
+    "outerColor": [
+      180,
+      130,
+      180
+    ],
+    "uniqueName": "WH Emei Trait",
+    "uniqueText": "직접 건설한 도시가 인구 5에 도달하면 구휼원(식량 +2, 행복 +1), 인구 10에 도달하면 의약원(식량 +2, 행복 +2)을 무료로 받습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Gain a free [WH Emei Relief House] [{non-[Annexed]} {non-[Puppeted]}] <in cities with at least [5] [Population]>",
+      "Gain a free [WH Emei Clinic] [{non-[Annexed]} {non-[Puppeted]}] <in cities with at least [10] [Population]>"
+    ],
+    "cities": [
+      "WH Emei Holding 0",
+      "WH Emei Holding 1",
+      "WH Emei Holding 2",
+      "WH Emei Holding 3",
+      "WH Emei Holding 4",
+      "WH Emei Holding 5",
+      "WH Emei Holding 6",
+      "WH Emei Holding 7",
+      "WH Emei Holding 8",
+      "WH Emei Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "아미파(구파일방) 세력입니다. 국가 특성 '구휼과 정착'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Qingcheng",
+    "leaderName": "WH Qingcheng Leader",
+    "preferredVictoryType": "Cultural",
+    "innerColor": [
+      240,
+      250,
+      246
+    ],
+    "outerColor": [
+      56,
+      154,
+      127
+    ],
+    "uniqueName": "WH Qingcheng Trait",
+    "uniqueText": "철학 연구 후 자원이 없는 숲에 숲을 보존한 채 청성도관(문화 +2, 과학 +1, 서로 인접 건설 불가)을 건설할 수 있습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Comment [철학 이후 자원이 없는 숲에 숲을 유지한 채 고유 시설 청성도관(문화 +2, 과학 +1, 인접 건설 불가) 건설 가능]"
+    ],
+    "cities": [
+      "WH Qingcheng Holding 0",
+      "WH Qingcheng Holding 1",
+      "WH Qingcheng Holding 2",
+      "WH Qingcheng Holding 3",
+      "WH Qingcheng Holding 4",
+      "WH Qingcheng Holding 5",
+      "WH Qingcheng Holding 6",
+      "WH Qingcheng Holding 7",
+      "WH Qingcheng Holding 8",
+      "WH Qingcheng Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "청성파(구파일방) 세력입니다. 국가 특성 '청산도맥'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Forest"
+    ]
+  },
+  {
+    "name": "WH Diancang",
+    "leaderName": "WH Diancang Leader",
+    "preferredVictoryType": "Diplomatic",
+    "innerColor": [
+      248,
+      242,
+      252
+    ],
+    "outerColor": [
+      155,
+      112,
+      176
+    ],
+    "uniqueName": "WH Diancang Trait",
+    "uniqueText": "도시국가와 10턴 연속 동맹을 유지하면 금을 지불해 직할 합병하거나 꼭두각시 도시로 편입할 수 있습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Can spend Gold to annex or puppet a City-State that has been your Ally for [10] turns"
+    ],
+    "cities": [
+      "WH Diancang Holding 0",
+      "WH Diancang Holding 1",
+      "WH Diancang Holding 2",
+      "WH Diancang Holding 3",
+      "WH Diancang Holding 4",
+      "WH Diancang Holding 5",
+      "WH Diancang Holding 6",
+      "WH Diancang Holding 7",
+      "WH Diancang Holding 8",
+      "WH Diancang Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "점창파(구파일방) 세력입니다. 국가 특성 '창산의 맹약'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Beggars",
+    "leaderName": "WH Beggars Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      250,
+      246,
+      232
+    ],
+    "outerColor": [
+      170,
+      147,
+      78
+    ],
+    "uniqueName": "WH Beggars Trait",
+    "uniqueText": "직접 건설한 도시는 인구 2로 시작하며 무료 개방분타(금 +1, 문화 +1)를 얻습니다. 도시 수 증가로 인한 사회정책 문화 비용 부담이 50% 줄어듭니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "[+1] population [in this city] <upon founding a city>",
+      "Gain a free [WH Beggars Branch] [in this city] <upon founding a city>",
+      "Each city founded increases culture cost of policies [50]% less than normal"
+    ],
+    "cities": [
+      "WH Beggars Holding 0",
+      "WH Beggars Holding 1",
+      "WH Beggars Holding 2",
+      "WH Beggars Holding 3",
+      "WH Beggars Holding 4",
+      "WH Beggars Holding 5",
+      "WH Beggars Holding 6",
+      "WH Beggars Holding 7",
+      "WH Beggars Holding 8",
+      "WH Beggars Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "개방(구파일방) 세력입니다. 국가 특성 '천하분타'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Nangong",
+    "leaderName": "WH Nangong Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      240,
+      245,
+      253
+    ],
+    "outerColor": [
+      88,
+      121,
+      193
+    ],
+    "uniqueName": "WH Nangong Trait",
+    "uniqueText": "마지막 사치 자원을 다른 세력에 수출해도 해당 자원의 행복을 100% 유지하며, 일반 건물의 금 구매 비용이 20% 감소합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Retain [100]% of the happiness from a luxury after the last copy has been traded away",
+      "[Gold] cost of purchasing [Building] buildings [-20]%"
+    ],
+    "cities": [
+      "WH Nangong Holding 0",
+      "WH Nangong Holding 1",
+      "WH Nangong Holding 2",
+      "WH Nangong Holding 3",
+      "WH Nangong Holding 4",
+      "WH Nangong Holding 5",
+      "WH Nangong Holding 6",
+      "WH Nangong Holding 7",
+      "WH Nangong Holding 8",
+      "WH Nangong Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "남궁세가(오대세가) 세력입니다. 국가 특성 '명가의 상권'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Tang",
+    "leaderName": "WH Tang Leader",
+    "preferredVictoryType": "Scientific",
+    "innerColor": [
+      241,
+      250,
+      240
+    ],
+    "outerColor": [
+      97,
+      156,
+      90
+    ],
+    "uniqueName": "WH Tang Trait",
+    "uniqueText": "철기 연구 후 철 1을 점유하는 고유 건물 기관연구방(과학 +4, 생산력 +2)을 건설할 수 있습니다. 전용 문파원은 기본 사거리 2의 원거리 암기 부대이며 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Comment [철기 이후 철 1을 점유하는 고유 건물 기관연구방(생산비 100, 유지비 2, 과학 +4, 생산력 +2) 건설 가능]"
+    ],
+    "cities": [
+      "WH Tang Holding 0",
+      "WH Tang Holding 1",
+      "WH Tang Holding 2",
+      "WH Tang Holding 3",
+      "WH Tang Holding 4",
+      "WH Tang Holding 5",
+      "WH Tang Holding 6",
+      "WH Tang Holding 7",
+      "WH Tang Holding 8",
+      "WH Tang Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "사천당가(오대세가) 세력입니다. 국가 특성 '독과 기관의 비전'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Forest"
+    ]
+  },
+  {
+    "name": "WH Peng",
+    "leaderName": "WH Peng Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      252,
+      244,
+      239
+    ],
+    "outerColor": [
+      182,
+      97,
+      62
+    ],
+    "uniqueName": "WH Peng Trait",
+    "uniqueText": "보유 도시 수가 2~5개가 되는 직접 건설 도시에 무료 일꾼 1명이 등장하며, 농장 건설 속도가 25% 빨라집니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Free [Worker] appears <upon founding a city> <when number of [Cities] is between [2] and [5]>",
+      "Can build [Farm] improvements at a [+25]% rate"
+    ],
+    "cities": [
+      "WH Peng Holding 0",
+      "WH Peng Holding 1",
+      "WH Peng Holding 2",
+      "WH Peng Holding 3",
+      "WH Peng Holding 4",
+      "WH Peng Holding 5",
+      "WH Peng Holding 6",
+      "WH Peng Holding 7",
+      "WH Peng Holding 8",
+      "WH Peng Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "하북팽가(오대세가) 세력입니다. 국가 특성 '하북개척'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 대안 구현. 기본 엔진에 영구 누적 도시 건설 횟수 기록이 없어 현재 보유 도시 수 2~5개 구간으로 대체 구현했습니다. 도시를 잃은 뒤 다시 건설하면 재발동할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Zhuge",
+    "leaderName": "WH Zhuge Leader",
+    "preferredVictoryType": "Scientific",
+    "innerColor": [
+      241,
+      249,
+      250
+    ],
+    "outerColor": [
+      94,
+      154,
+      156
+    ],
+    "uniqueName": "WH Zhuge Trait",
+    "uniqueText": "천기연산 세력 특성은 Unciv 5.0.6 기본 엔진 제약으로 미구현 상태입니다. 전용 문파원은 전투 경험치 획득 +25%와 진법 지원 무공을 가집니다.",
+    "uniques": [
+      "Comment [천기연산 특성은 Unciv 5.0.6 기본 엔진 제약으로 미구현 (호환성 문서 참고)]"
+    ],
+    "cities": [
+      "WH Zhuge Holding 0",
+      "WH Zhuge Holding 1",
+      "WH Zhuge Holding 2",
+      "WH Zhuge Holding 3",
+      "WH Zhuge Holding 4",
+      "WH Zhuge Holding 5",
+      "WH Zhuge Holding 6",
+      "WH Zhuge Holding 7",
+      "WH Zhuge Holding 8",
+      "WH Zhuge Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "제갈세가(오대세가) 세력입니다. 국가 특성 '천기연산'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 미구현. Unciv 5.0.6 기본 엔진 제약으로 미구현 상태이며 임의 수치 보너스로 대체하지 않았습니다."
+      }
+    ]
+  },
+  {
+    "name": "WH Murong",
+    "leaderName": "WH Murong Leader",
+    "preferredVictoryType": "Scientific",
+    "innerColor": [
+      246,
+      243,
+      252
+    ],
+    "outerColor": [
+      132,
+      116,
+      167
+    ],
+    "uniqueName": "WH Murong Trait",
+    "uniqueText": "첩보가 활성화된 게임에서 수도 건설 시 첩보원 1명을 초반부터 확보하며, 외국 도시 첩보 효율 +33%로 기술 탈취 시간을 약 25% 줄입니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Gain an extra spy <upon founding a city> <when number of [Cities] is equal to [1]>",
+      "[+33]% spy effectiveness [in foreign cities]"
+    ],
+    "cities": [
+      "WH Murong Holding 0",
+      "WH Murong Holding 1",
+      "WH Murong Holding 2",
+      "WH Murong Holding 3",
+      "WH Murong Holding 4",
+      "WH Murong Holding 5",
+      "WH Murong Holding 6",
+      "WH Murong Holding 7",
+      "WH Murong Holding 8",
+      "WH Murong Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "모용세가(오대세가) 세력입니다. 국가 특성 '백가수집'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 부분 대안 구현. 새 게임 설정에서 첩보 옵션을 켜야 초반 첩보원이 지급됩니다. 외국 도시 첩보 효율 +33%로 기술 탈취 시간을 약 25% 줄이며, 다른 외국 첩보 작업에도 함께 적용됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH HeavenlyDemon",
+    "leaderName": "WH HeavenlyDemon Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      246,
+      240,
+      252
+    ],
+    "outerColor": [
+      104,
+      62,
+      141
+    ],
+    "uniqueName": "WH HeavenlyDemon Trait",
+    "uniqueText": "점령 도시를 직할 합병하면 무료 천마법원을 얻으며, 꼭두각시 도시에서도 금 구매가 가능합니다. 도시 점령 및 야만인 주둔지 금 수입이 50% 증가합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Gain a free [WH Demon Court] [in annexed cities]",
+      "May buy items in puppet cities",
+      "Receive [+50]% Gold from Barbarian encampments and pillaging Cities"
+    ],
+    "cities": [
+      "WH HeavenlyDemon Holding 0",
+      "WH HeavenlyDemon Holding 1",
+      "WH HeavenlyDemon Holding 2",
+      "WH HeavenlyDemon Holding 3",
+      "WH HeavenlyDemon Holding 4",
+      "WH HeavenlyDemon Holding 5",
+      "WH HeavenlyDemon Holding 6",
+      "WH HeavenlyDemon Holding 7",
+      "WH HeavenlyDemon Holding 8",
+      "WH HeavenlyDemon Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "마교(기타) 세력입니다. 국가 특성 '군림천하'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 부분 대안 구현. 무료 천마법원은 직할 합병 후 다음 턴 시작 시 지급되며 판매할 수 없습니다. 점령 금 보너스 +50%는 엔진 구조상 야만인 주둔지 제거 금에도 함께 적용됩니다."
+      }
+    ]
+  },
+  {
+    "name": "WH BloodCult",
+    "leaderName": "WH BloodCult Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      253,
+      240,
+      242
+    ],
+    "outerColor": [
+      174,
+      48,
+      62
+    ],
+    "uniqueName": "WH BloodCult Trait",
+    "uniqueText": "적 전투 부대(야만인 포함)를 처치할 때마다 해당 부대의 기본 근접 및 원거리 전투력 중 큰 값의 100%를 문화로 얻습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Earn [100]% of killed [Military] unit's [Strength] as [Culture]"
+    ],
+    "cities": [
+      "WH BloodCult Holding 0",
+      "WH BloodCult Holding 1",
+      "WH BloodCult Holding 2",
+      "WH BloodCult Holding 3",
+      "WH BloodCult Holding 4",
+      "WH BloodCult Holding 5",
+      "WH BloodCult Holding 6",
+      "WH BloodCult Holding 7",
+      "WH BloodCult Holding 8",
+      "WH BloodCult Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "혈교(기타) 세력입니다. 국가 특성 '혈해귀원'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ]
+  },
+  {
+    "name": "WH Greenwood",
+    "leaderName": "WH Greenwood Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      242,
+      249,
+      239
+    ],
+    "outerColor": [
+      82,
+      131,
+      68
+    ],
+    "uniqueName": "WH Greenwood Trait",
+    "uniqueText": "모든 소속 부대는 약탈 시 이동력을 소모하지 않고 타일 약탈 수입이 100% 증가하며, 개척자 금 구매 비용이 25% 감소합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "No movement cost to pillage",
+      "[+100]% Yield from pillaging tiles",
+      "[Gold] cost of purchasing [Settler] units [-25]%"
+    ],
+    "cities": [
+      "WH Greenwood Holding 0",
+      "WH Greenwood Holding 1",
+      "WH Greenwood Holding 2",
+      "WH Greenwood Holding 3",
+      "WH Greenwood Holding 4",
+      "WH Greenwood Holding 5",
+      "WH Greenwood Holding 6",
+      "WH Greenwood Holding 7",
+      "WH Greenwood Holding 8",
+      "WH Greenwood Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "녹림(기타) 세력입니다. 국가 특성 '녹림십팔채'는 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Forest"
+    ]
+  },
+  {
+    "name": "WH IcePalace",
+    "leaderName": "WH IcePalace Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      240,
+      249,
+      253
+    ],
+    "outerColor": [
+      105,
+      181,
+      208
+    ],
+    "uniqueName": "WH IcePalace Trait",
+    "uniqueText": "농업 연구 후 언덕, 산악, 자원이 없는 평지 설원(식량 +3, 생산력 +1)과 평지 툰드라(식량 +2, 생산력 +1)에 고유 시설 빙원농장을 건설할 수 있습니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "Comment [농업 이후 평지 설원(식량 +3, 생산력 +1)과 평지 툰드라(식량 +2, 생산력 +1)에 고유 시설 빙원농장 건설 가능]"
+    ],
+    "cities": [
+      "WH IcePalace Holding 0",
+      "WH IcePalace Holding 1",
+      "WH IcePalace Holding 2",
+      "WH IcePalace Holding 3",
+      "WH IcePalace Holding 4",
+      "WH IcePalace Holding 5",
+      "WH IcePalace Holding 6",
+      "WH IcePalace Holding 7",
+      "WH IcePalace Holding 8",
+      "WH IcePalace Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "북해빙궁(기타) 세력입니다. 국가 특성 '동토개간'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Tundra"
+    ]
+  },
+  {
+    "name": "WH BeastPalace",
+    "leaderName": "WH BeastPalace Leader",
+    "preferredVictoryType": "Domination",
+    "innerColor": [
+      246,
+      250,
+      238
+    ],
+    "outerColor": [
+      130,
+      164,
+      61
+    ],
+    "uniqueName": "WH BeastPalace Trait",
+    "uniqueText": "자국 영토의 숲과 정글을 도로처럼 이용하고 바퀴 연구 후 도시 연결에도 활용하며, 시민이 일하는 정글 타일의 식량이 1 증가합니다. 전용 문파원은 전투 경험치 획득 +25%를 가집니다.",
+    "uniques": [
+      "All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
+      "[+1 Food] from [Jungle] tiles [in all cities]"
+    ],
+    "cities": [
+      "WH BeastPalace Holding 0",
+      "WH BeastPalace Holding 1",
+      "WH BeastPalace Holding 2",
+      "WH BeastPalace Holding 3",
+      "WH BeastPalace Holding 4",
+      "WH BeastPalace Holding 5",
+      "WH BeastPalace Holding 6",
+      "WH BeastPalace Holding 7",
+      "WH BeastPalace Holding 8",
+      "WH BeastPalace Holding 9"
+    ],
+    "civilopediaText": [
+      {
+        "text": "남만야수궁(기타) 세력입니다. 국가 특성 '밀림의 길'은 국가 전체 규칙으로 적용되며, 무공은 각 문파원 부대가 경험치 승급으로 개별 수련합니다."
+      },
+      {
+        "text": "특성 구현 상태: 원안 구현."
+      }
+    ],
+    "startBias": [
+      "Jungle"
+    ]
+  }
+]

@@ -1,0 +1,2959 @@
+units.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TileSets/FantasyHex/Units/WH Shaolin Basic Unit
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Basic Unit-1
+  rotate: false
+  xy: 86, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Basic Unit-2
+  rotate: false
+  xy: 170, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Iron Unit
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Iron Unit-1
+  rotate: false
+  xy: 86, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Iron Unit-2
+  rotate: false
+  xy: 170, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Steel Unit
+  rotate: false
+  xy: 254, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Steel Unit-1
+  rotate: false
+  xy: 338, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Steel Unit-2
+  rotate: false
+  xy: 422, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Refined Unit
+  rotate: false
+  xy: 254, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Refined Unit-1
+  rotate: false
+  xy: 338, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Refined Unit-2
+  rotate: false
+  xy: 422, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Masterwork Unit
+  rotate: false
+  xy: 506, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Masterwork Unit-1
+  rotate: false
+  xy: 590, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Masterwork Unit-2
+  rotate: false
+  xy: 674, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Grandwork Unit
+  rotate: false
+  xy: 506, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Grandwork Unit-1
+  rotate: false
+  xy: 590, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Grandwork Unit-2
+  rotate: false
+  xy: 674, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Supreme Unit
+  rotate: false
+  xy: 506, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Supreme Unit-1
+  rotate: false
+  xy: 590, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Shaolin Supreme Unit-2
+  rotate: false
+  xy: 674, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Basic Unit
+  rotate: false
+  xy: 758, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Basic Unit-1
+  rotate: false
+  xy: 842, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Basic Unit-2
+  rotate: false
+  xy: 926, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Iron Unit
+  rotate: false
+  xy: 758, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Iron Unit-1
+  rotate: false
+  xy: 842, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Iron Unit-2
+  rotate: false
+  xy: 926, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Steel Unit
+  rotate: false
+  xy: 1010, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Steel Unit-1
+  rotate: false
+  xy: 1094, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Steel Unit-2
+  rotate: false
+  xy: 1178, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Refined Unit
+  rotate: false
+  xy: 1010, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Refined Unit-1
+  rotate: false
+  xy: 1094, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Refined Unit-2
+  rotate: false
+  xy: 1178, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Masterwork Unit
+  rotate: false
+  xy: 1262, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Masterwork Unit-1
+  rotate: false
+  xy: 1346, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Masterwork Unit-2
+  rotate: false
+  xy: 1430, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Grandwork Unit
+  rotate: false
+  xy: 1262, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Grandwork Unit-1
+  rotate: false
+  xy: 1346, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Grandwork Unit-2
+  rotate: false
+  xy: 1430, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Supreme Unit
+  rotate: false
+  xy: 1262, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Supreme Unit-1
+  rotate: false
+  xy: 1346, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Wudang Supreme Unit-2
+  rotate: false
+  xy: 1430, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Basic Unit
+  rotate: false
+  xy: 1514, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Basic Unit-1
+  rotate: false
+  xy: 1598, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Basic Unit-2
+  rotate: false
+  xy: 1682, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Iron Unit
+  rotate: false
+  xy: 1514, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Iron Unit-1
+  rotate: false
+  xy: 1598, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Iron Unit-2
+  rotate: false
+  xy: 1682, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Steel Unit
+  rotate: false
+  xy: 1766, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Steel Unit-1
+  rotate: false
+  xy: 1850, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Steel Unit-2
+  rotate: false
+  xy: 1934, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Refined Unit
+  rotate: false
+  xy: 1766, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Refined Unit-1
+  rotate: false
+  xy: 1850, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Refined Unit-2
+  rotate: false
+  xy: 1934, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Masterwork Unit
+  rotate: false
+  xy: 2, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Masterwork Unit-1
+  rotate: false
+  xy: 86, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Masterwork Unit-2
+  rotate: false
+  xy: 170, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Grandwork Unit
+  rotate: false
+  xy: 2, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Grandwork Unit-1
+  rotate: false
+  xy: 86, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Grandwork Unit-2
+  rotate: false
+  xy: 170, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Supreme Unit
+  rotate: false
+  xy: 2, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Supreme Unit-1
+  rotate: false
+  xy: 86, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Huashan Supreme Unit-2
+  rotate: false
+  xy: 170, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Basic Unit
+  rotate: false
+  xy: 254, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Basic Unit-1
+  rotate: false
+  xy: 338, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Basic Unit-2
+  rotate: false
+  xy: 422, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Iron Unit
+  rotate: false
+  xy: 254, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Iron Unit-1
+  rotate: false
+  xy: 338, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Iron Unit-2
+  rotate: false
+  xy: 422, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Steel Unit
+  rotate: false
+  xy: 506, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Steel Unit-1
+  rotate: false
+  xy: 590, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Steel Unit-2
+  rotate: false
+  xy: 674, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Refined Unit
+  rotate: false
+  xy: 506, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Refined Unit-1
+  rotate: false
+  xy: 590, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Refined Unit-2
+  rotate: false
+  xy: 674, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Masterwork Unit
+  rotate: false
+  xy: 758, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Masterwork Unit-1
+  rotate: false
+  xy: 842, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Masterwork Unit-2
+  rotate: false
+  xy: 926, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Grandwork Unit
+  rotate: false
+  xy: 758, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Grandwork Unit-1
+  rotate: false
+  xy: 842, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Grandwork Unit-2
+  rotate: false
+  xy: 926, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Supreme Unit
+  rotate: false
+  xy: 758, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Supreme Unit-1
+  rotate: false
+  xy: 842, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhongnan Supreme Unit-2
+  rotate: false
+  xy: 926, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Basic Unit
+  rotate: false
+  xy: 1010, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Basic Unit-1
+  rotate: false
+  xy: 1094, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Basic Unit-2
+  rotate: false
+  xy: 1178, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Iron Unit
+  rotate: false
+  xy: 1010, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Iron Unit-1
+  rotate: false
+  xy: 1094, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Iron Unit-2
+  rotate: false
+  xy: 1178, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Steel Unit
+  rotate: false
+  xy: 1262, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Steel Unit-1
+  rotate: false
+  xy: 1346, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Steel Unit-2
+  rotate: false
+  xy: 1430, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Refined Unit
+  rotate: false
+  xy: 1262, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Refined Unit-1
+  rotate: false
+  xy: 1346, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Refined Unit-2
+  rotate: false
+  xy: 1430, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Masterwork Unit
+  rotate: false
+  xy: 1514, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Masterwork Unit-1
+  rotate: false
+  xy: 1598, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Masterwork Unit-2
+  rotate: false
+  xy: 1682, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Grandwork Unit
+  rotate: false
+  xy: 1514, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Grandwork Unit-1
+  rotate: false
+  xy: 1598, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Grandwork Unit-2
+  rotate: false
+  xy: 1682, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Supreme Unit
+  rotate: false
+  xy: 1514, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Supreme Unit-1
+  rotate: false
+  xy: 1598, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kongtong Supreme Unit-2
+  rotate: false
+  xy: 1682, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Basic Unit
+  rotate: false
+  xy: 1766, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Basic Unit-1
+  rotate: false
+  xy: 1850, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Basic Unit-2
+  rotate: false
+  xy: 1934, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Iron Unit
+  rotate: false
+  xy: 1766, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Iron Unit-1
+  rotate: false
+  xy: 1850, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Iron Unit-2
+  rotate: false
+  xy: 1934, 86
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Steel Unit
+  rotate: false
+  xy: 2, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Steel Unit-1
+  rotate: false
+  xy: 86, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Steel Unit-2
+  rotate: false
+  xy: 170, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Refined Unit
+  rotate: false
+  xy: 2, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Refined Unit-1
+  rotate: false
+  xy: 86, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Refined Unit-2
+  rotate: false
+  xy: 170, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Masterwork Unit
+  rotate: false
+  xy: 254, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Masterwork Unit-1
+  rotate: false
+  xy: 338, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Masterwork Unit-2
+  rotate: false
+  xy: 422, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Grandwork Unit
+  rotate: false
+  xy: 254, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Grandwork Unit-1
+  rotate: false
+  xy: 338, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Grandwork Unit-2
+  rotate: false
+  xy: 422, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Supreme Unit
+  rotate: false
+  xy: 254, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Supreme Unit-1
+  rotate: false
+  xy: 338, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Kunlun Supreme Unit-2
+  rotate: false
+  xy: 422, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Basic Unit
+  rotate: false
+  xy: 506, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Basic Unit-1
+  rotate: false
+  xy: 590, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Basic Unit-2
+  rotate: false
+  xy: 674, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Iron Unit
+  rotate: false
+  xy: 506, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Iron Unit-1
+  rotate: false
+  xy: 590, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Iron Unit-2
+  rotate: false
+  xy: 674, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Steel Unit
+  rotate: false
+  xy: 758, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Steel Unit-1
+  rotate: false
+  xy: 842, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Steel Unit-2
+  rotate: false
+  xy: 926, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Refined Unit
+  rotate: false
+  xy: 758, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Refined Unit-1
+  rotate: false
+  xy: 842, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Refined Unit-2
+  rotate: false
+  xy: 926, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Masterwork Unit
+  rotate: false
+  xy: 1010, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Masterwork Unit-1
+  rotate: false
+  xy: 1094, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Masterwork Unit-2
+  rotate: false
+  xy: 1178, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Grandwork Unit
+  rotate: false
+  xy: 1010, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Grandwork Unit-1
+  rotate: false
+  xy: 1094, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Grandwork Unit-2
+  rotate: false
+  xy: 1178, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Supreme Unit
+  rotate: false
+  xy: 1010, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Supreme Unit-1
+  rotate: false
+  xy: 1094, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Emei Supreme Unit-2
+  rotate: false
+  xy: 1178, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Basic Unit
+  rotate: false
+  xy: 1262, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Basic Unit-1
+  rotate: false
+  xy: 1346, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Basic Unit-2
+  rotate: false
+  xy: 1430, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Iron Unit
+  rotate: false
+  xy: 1262, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Iron Unit-1
+  rotate: false
+  xy: 1346, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Iron Unit-2
+  rotate: false
+  xy: 1430, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Steel Unit
+  rotate: false
+  xy: 1514, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Steel Unit-1
+  rotate: false
+  xy: 1598, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Steel Unit-2
+  rotate: false
+  xy: 1682, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Refined Unit
+  rotate: false
+  xy: 1514, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Refined Unit-1
+  rotate: false
+  xy: 1598, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Refined Unit-2
+  rotate: false
+  xy: 1682, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Masterwork Unit
+  rotate: false
+  xy: 1766, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Masterwork Unit-1
+  rotate: false
+  xy: 1850, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Masterwork Unit-2
+  rotate: false
+  xy: 1934, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Grandwork Unit
+  rotate: false
+  xy: 1766, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Grandwork Unit-1
+  rotate: false
+  xy: 1850, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Grandwork Unit-2
+  rotate: false
+  xy: 1934, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Supreme Unit
+  rotate: false
+  xy: 1766, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Supreme Unit-1
+  rotate: false
+  xy: 1850, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Qingcheng Supreme Unit-2
+  rotate: false
+  xy: 1934, 170
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Basic Unit
+  rotate: false
+  xy: 2, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Basic Unit-1
+  rotate: false
+  xy: 86, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Basic Unit-2
+  rotate: false
+  xy: 170, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Iron Unit
+  rotate: false
+  xy: 2, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Iron Unit-1
+  rotate: false
+  xy: 86, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Iron Unit-2
+  rotate: false
+  xy: 170, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Steel Unit
+  rotate: false
+  xy: 254, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Steel Unit-1
+  rotate: false
+  xy: 338, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Steel Unit-2
+  rotate: false
+  xy: 422, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Refined Unit
+  rotate: false
+  xy: 254, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Refined Unit-1
+  rotate: false
+  xy: 338, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Refined Unit-2
+  rotate: false
+  xy: 422, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Masterwork Unit
+  rotate: false
+  xy: 506, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Masterwork Unit-1
+  rotate: false
+  xy: 590, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Masterwork Unit-2
+  rotate: false
+  xy: 674, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Grandwork Unit
+  rotate: false
+  xy: 506, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Grandwork Unit-1
+  rotate: false
+  xy: 590, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Grandwork Unit-2
+  rotate: false
+  xy: 674, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Supreme Unit
+  rotate: false
+  xy: 506, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Supreme Unit-1
+  rotate: false
+  xy: 590, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Diancang Supreme Unit-2
+  rotate: false
+  xy: 674, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Basic Unit
+  rotate: false
+  xy: 758, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Basic Unit-1
+  rotate: false
+  xy: 842, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Basic Unit-2
+  rotate: false
+  xy: 926, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Iron Unit
+  rotate: false
+  xy: 758, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Iron Unit-1
+  rotate: false
+  xy: 842, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Iron Unit-2
+  rotate: false
+  xy: 926, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Steel Unit
+  rotate: false
+  xy: 1010, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Steel Unit-1
+  rotate: false
+  xy: 1094, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Steel Unit-2
+  rotate: false
+  xy: 1178, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Refined Unit
+  rotate: false
+  xy: 1010, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Refined Unit-1
+  rotate: false
+  xy: 1094, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Refined Unit-2
+  rotate: false
+  xy: 1178, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Masterwork Unit
+  rotate: false
+  xy: 1262, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Masterwork Unit-1
+  rotate: false
+  xy: 1346, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Masterwork Unit-2
+  rotate: false
+  xy: 1430, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Grandwork Unit
+  rotate: false
+  xy: 1262, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Grandwork Unit-1
+  rotate: false
+  xy: 1346, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Grandwork Unit-2
+  rotate: false
+  xy: 1430, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Supreme Unit
+  rotate: false
+  xy: 1262, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Supreme Unit-1
+  rotate: false
+  xy: 1346, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Beggars Supreme Unit-2
+  rotate: false
+  xy: 1430, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Basic Unit
+  rotate: false
+  xy: 1514, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Basic Unit-1
+  rotate: false
+  xy: 1598, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Basic Unit-2
+  rotate: false
+  xy: 1682, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Iron Unit
+  rotate: false
+  xy: 1514, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Iron Unit-1
+  rotate: false
+  xy: 1598, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Iron Unit-2
+  rotate: false
+  xy: 1682, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Steel Unit
+  rotate: false
+  xy: 1766, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Steel Unit-1
+  rotate: false
+  xy: 1850, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Steel Unit-2
+  rotate: false
+  xy: 1934, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Refined Unit
+  rotate: false
+  xy: 1766, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Refined Unit-1
+  rotate: false
+  xy: 1850, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Refined Unit-2
+  rotate: false
+  xy: 1934, 254
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Masterwork Unit
+  rotate: false
+  xy: 2, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Masterwork Unit-1
+  rotate: false
+  xy: 86, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Masterwork Unit-2
+  rotate: false
+  xy: 170, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Grandwork Unit
+  rotate: false
+  xy: 2, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Grandwork Unit-1
+  rotate: false
+  xy: 86, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Grandwork Unit-2
+  rotate: false
+  xy: 170, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Supreme Unit
+  rotate: false
+  xy: 2, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Supreme Unit-1
+  rotate: false
+  xy: 86, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Nangong Supreme Unit-2
+  rotate: false
+  xy: 170, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Basic Unit
+  rotate: false
+  xy: 254, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Basic Unit-1
+  rotate: false
+  xy: 338, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Basic Unit-2
+  rotate: false
+  xy: 422, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Iron Unit
+  rotate: false
+  xy: 254, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Iron Unit-1
+  rotate: false
+  xy: 338, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Iron Unit-2
+  rotate: false
+  xy: 422, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Steel Unit
+  rotate: false
+  xy: 506, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Steel Unit-1
+  rotate: false
+  xy: 590, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Steel Unit-2
+  rotate: false
+  xy: 674, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Refined Unit
+  rotate: false
+  xy: 506, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Refined Unit-1
+  rotate: false
+  xy: 590, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Refined Unit-2
+  rotate: false
+  xy: 674, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Masterwork Unit
+  rotate: false
+  xy: 758, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Masterwork Unit-1
+  rotate: false
+  xy: 842, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Masterwork Unit-2
+  rotate: false
+  xy: 926, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Grandwork Unit
+  rotate: false
+  xy: 758, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Grandwork Unit-1
+  rotate: false
+  xy: 842, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Grandwork Unit-2
+  rotate: false
+  xy: 926, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Supreme Unit
+  rotate: false
+  xy: 758, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Supreme Unit-1
+  rotate: false
+  xy: 842, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Tang Supreme Unit-2
+  rotate: false
+  xy: 926, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Basic Unit
+  rotate: false
+  xy: 1010, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Basic Unit-1
+  rotate: false
+  xy: 1094, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Basic Unit-2
+  rotate: false
+  xy: 1178, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Iron Unit
+  rotate: false
+  xy: 1010, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Iron Unit-1
+  rotate: false
+  xy: 1094, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Iron Unit-2
+  rotate: false
+  xy: 1178, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Steel Unit
+  rotate: false
+  xy: 1262, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Steel Unit-1
+  rotate: false
+  xy: 1346, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Steel Unit-2
+  rotate: false
+  xy: 1430, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Refined Unit
+  rotate: false
+  xy: 1262, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Refined Unit-1
+  rotate: false
+  xy: 1346, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Refined Unit-2
+  rotate: false
+  xy: 1430, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Masterwork Unit
+  rotate: false
+  xy: 1514, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Masterwork Unit-1
+  rotate: false
+  xy: 1598, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Masterwork Unit-2
+  rotate: false
+  xy: 1682, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Grandwork Unit
+  rotate: false
+  xy: 1514, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Grandwork Unit-1
+  rotate: false
+  xy: 1598, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Grandwork Unit-2
+  rotate: false
+  xy: 1682, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Supreme Unit
+  rotate: false
+  xy: 1514, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Supreme Unit-1
+  rotate: false
+  xy: 1598, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Peng Supreme Unit-2
+  rotate: false
+  xy: 1682, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Basic Unit
+  rotate: false
+  xy: 1766, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Basic Unit-1
+  rotate: false
+  xy: 1850, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Basic Unit-2
+  rotate: false
+  xy: 1934, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Iron Unit
+  rotate: false
+  xy: 1766, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Iron Unit-1
+  rotate: false
+  xy: 1850, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Iron Unit-2
+  rotate: false
+  xy: 1934, 338
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Steel Unit
+  rotate: false
+  xy: 2, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Steel Unit-1
+  rotate: false
+  xy: 86, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Steel Unit-2
+  rotate: false
+  xy: 170, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Refined Unit
+  rotate: false
+  xy: 2, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Refined Unit-1
+  rotate: false
+  xy: 86, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Refined Unit-2
+  rotate: false
+  xy: 170, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Masterwork Unit
+  rotate: false
+  xy: 254, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Masterwork Unit-1
+  rotate: false
+  xy: 338, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Masterwork Unit-2
+  rotate: false
+  xy: 422, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Grandwork Unit
+  rotate: false
+  xy: 254, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Grandwork Unit-1
+  rotate: false
+  xy: 338, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Grandwork Unit-2
+  rotate: false
+  xy: 422, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Supreme Unit
+  rotate: false
+  xy: 254, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Supreme Unit-1
+  rotate: false
+  xy: 338, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Zhuge Supreme Unit-2
+  rotate: false
+  xy: 422, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Basic Unit
+  rotate: false
+  xy: 506, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Basic Unit-1
+  rotate: false
+  xy: 590, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Basic Unit-2
+  rotate: false
+  xy: 674, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Iron Unit
+  rotate: false
+  xy: 506, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Iron Unit-1
+  rotate: false
+  xy: 590, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Iron Unit-2
+  rotate: false
+  xy: 674, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Steel Unit
+  rotate: false
+  xy: 758, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Steel Unit-1
+  rotate: false
+  xy: 842, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Steel Unit-2
+  rotate: false
+  xy: 926, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Refined Unit
+  rotate: false
+  xy: 758, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Refined Unit-1
+  rotate: false
+  xy: 842, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Refined Unit-2
+  rotate: false
+  xy: 926, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Masterwork Unit
+  rotate: false
+  xy: 1010, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Masterwork Unit-1
+  rotate: false
+  xy: 1094, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Masterwork Unit-2
+  rotate: false
+  xy: 1178, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Grandwork Unit
+  rotate: false
+  xy: 1010, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Grandwork Unit-1
+  rotate: false
+  xy: 1094, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Grandwork Unit-2
+  rotate: false
+  xy: 1178, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Supreme Unit
+  rotate: false
+  xy: 1010, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Supreme Unit-1
+  rotate: false
+  xy: 1094, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Murong Supreme Unit-2
+  rotate: false
+  xy: 1178, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Basic Unit
+  rotate: false
+  xy: 1262, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Basic Unit-1
+  rotate: false
+  xy: 1346, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Basic Unit-2
+  rotate: false
+  xy: 1430, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Iron Unit
+  rotate: false
+  xy: 1262, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Iron Unit-1
+  rotate: false
+  xy: 1346, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Iron Unit-2
+  rotate: false
+  xy: 1430, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Steel Unit
+  rotate: false
+  xy: 1514, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Steel Unit-1
+  rotate: false
+  xy: 1598, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Steel Unit-2
+  rotate: false
+  xy: 1682, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Refined Unit
+  rotate: false
+  xy: 1514, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Refined Unit-1
+  rotate: false
+  xy: 1598, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Refined Unit-2
+  rotate: false
+  xy: 1682, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Masterwork Unit
+  rotate: false
+  xy: 1766, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Masterwork Unit-1
+  rotate: false
+  xy: 1850, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Masterwork Unit-2
+  rotate: false
+  xy: 1934, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Grandwork Unit
+  rotate: false
+  xy: 1766, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Grandwork Unit-1
+  rotate: false
+  xy: 1850, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Grandwork Unit-2
+  rotate: false
+  xy: 1934, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Supreme Unit
+  rotate: false
+  xy: 1766, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Supreme Unit-1
+  rotate: false
+  xy: 1850, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH HeavenlyDemon Supreme Unit-2
+  rotate: false
+  xy: 1934, 422
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Basic Unit
+  rotate: false
+  xy: 2, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Basic Unit-1
+  rotate: false
+  xy: 86, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Basic Unit-2
+  rotate: false
+  xy: 170, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Iron Unit
+  rotate: false
+  xy: 2, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Iron Unit-1
+  rotate: false
+  xy: 86, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Iron Unit-2
+  rotate: false
+  xy: 170, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Steel Unit
+  rotate: false
+  xy: 254, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Steel Unit-1
+  rotate: false
+  xy: 338, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Steel Unit-2
+  rotate: false
+  xy: 422, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Refined Unit
+  rotate: false
+  xy: 254, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Refined Unit-1
+  rotate: false
+  xy: 338, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Refined Unit-2
+  rotate: false
+  xy: 422, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Masterwork Unit
+  rotate: false
+  xy: 506, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Masterwork Unit-1
+  rotate: false
+  xy: 590, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Masterwork Unit-2
+  rotate: false
+  xy: 674, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Grandwork Unit
+  rotate: false
+  xy: 506, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Grandwork Unit-1
+  rotate: false
+  xy: 590, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Grandwork Unit-2
+  rotate: false
+  xy: 674, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Supreme Unit
+  rotate: false
+  xy: 506, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Supreme Unit-1
+  rotate: false
+  xy: 590, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BloodCult Supreme Unit-2
+  rotate: false
+  xy: 674, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Basic Unit
+  rotate: false
+  xy: 758, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Basic Unit-1
+  rotate: false
+  xy: 842, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Basic Unit-2
+  rotate: false
+  xy: 926, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Iron Unit
+  rotate: false
+  xy: 758, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Iron Unit-1
+  rotate: false
+  xy: 842, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Iron Unit-2
+  rotate: false
+  xy: 926, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Steel Unit
+  rotate: false
+  xy: 1010, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Steel Unit-1
+  rotate: false
+  xy: 1094, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Steel Unit-2
+  rotate: false
+  xy: 1178, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Refined Unit
+  rotate: false
+  xy: 1010, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Refined Unit-1
+  rotate: false
+  xy: 1094, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Refined Unit-2
+  rotate: false
+  xy: 1178, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Masterwork Unit
+  rotate: false
+  xy: 1262, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Masterwork Unit-1
+  rotate: false
+  xy: 1346, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Masterwork Unit-2
+  rotate: false
+  xy: 1430, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Grandwork Unit
+  rotate: false
+  xy: 1262, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Grandwork Unit-1
+  rotate: false
+  xy: 1346, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Grandwork Unit-2
+  rotate: false
+  xy: 1430, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Supreme Unit
+  rotate: false
+  xy: 1262, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Supreme Unit-1
+  rotate: false
+  xy: 1346, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH Greenwood Supreme Unit-2
+  rotate: false
+  xy: 1430, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Basic Unit
+  rotate: false
+  xy: 1514, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Basic Unit-1
+  rotate: false
+  xy: 1598, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Basic Unit-2
+  rotate: false
+  xy: 1682, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Iron Unit
+  rotate: false
+  xy: 1514, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Iron Unit-1
+  rotate: false
+  xy: 1598, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Iron Unit-2
+  rotate: false
+  xy: 1682, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Steel Unit
+  rotate: false
+  xy: 1766, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Steel Unit-1
+  rotate: false
+  xy: 1850, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Steel Unit-2
+  rotate: false
+  xy: 1934, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Refined Unit
+  rotate: false
+  xy: 1766, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Refined Unit-1
+  rotate: false
+  xy: 1850, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Refined Unit-2
+  rotate: false
+  xy: 1934, 506
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Masterwork Unit
+  rotate: false
+  xy: 2, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Masterwork Unit-1
+  rotate: false
+  xy: 86, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Masterwork Unit-2
+  rotate: false
+  xy: 170, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Grandwork Unit
+  rotate: false
+  xy: 2, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Grandwork Unit-1
+  rotate: false
+  xy: 86, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Grandwork Unit-2
+  rotate: false
+  xy: 170, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Supreme Unit
+  rotate: false
+  xy: 2, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Supreme Unit-1
+  rotate: false
+  xy: 86, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH IcePalace Supreme Unit-2
+  rotate: false
+  xy: 170, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Basic Unit
+  rotate: false
+  xy: 254, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Basic Unit-1
+  rotate: false
+  xy: 338, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Basic Unit-2
+  rotate: false
+  xy: 422, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Iron Unit
+  rotate: false
+  xy: 254, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Iron Unit-1
+  rotate: false
+  xy: 338, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Iron Unit-2
+  rotate: false
+  xy: 422, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Steel Unit
+  rotate: false
+  xy: 506, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Steel Unit-1
+  rotate: false
+  xy: 590, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Steel Unit-2
+  rotate: false
+  xy: 674, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Refined Unit
+  rotate: false
+  xy: 506, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Refined Unit-1
+  rotate: false
+  xy: 590, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Refined Unit-2
+  rotate: false
+  xy: 674, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Masterwork Unit
+  rotate: false
+  xy: 758, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Masterwork Unit-1
+  rotate: false
+  xy: 842, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Masterwork Unit-2
+  rotate: false
+  xy: 926, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Grandwork Unit
+  rotate: false
+  xy: 758, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Grandwork Unit-1
+  rotate: false
+  xy: 842, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Grandwork Unit-2
+  rotate: false
+  xy: 926, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Supreme Unit
+  rotate: false
+  xy: 758, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Supreme Unit-1
+  rotate: false
+  xy: 842, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/WH BeastPalace Supreme Unit-2
+  rotate: false
+  xy: 926, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/WH Qingcheng Shrine
+  rotate: false
+  xy: 1010, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/WH IcePalace Tundra Farm
+  rotate: false
+  xy: 1094, 590
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
